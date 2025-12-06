@@ -1,0 +1,1001 @@
+StudentID,Age,Gender,Region,UrbanRural,SchoolType,Course,YearLevel,GWA,FamilyIncome,NumSiblings,ParentEducation,IsPWD,IsIndigenous,IsSoloParentDependent,StudyHoursPerDay,ExtracurricularActivities,HasPartTimeJob,AttendanceRate,EssayScore,InterviewScore,Eligible
+STU00001,23,Female,Region VIII,No,Public,BS Business Administration,2,84.28,468792,3,High School,No,No,Yes,4,1,No,85.19,81,93,No
+STU00002,21,Female,Region IV-A,Yes,Private,BS Architecture,2,83.94,314737,0,College,No,No,No,2,0,No,87.71,95,80,No
+STU00003,22,Male,Region VIII,Yes,Private,BS Nursing,4,87.45,358406,3,High School,No,No,No,4,0,No,93.75,96,86,No
+STU00004,18,Male,Region XIII,Yes,Public,BS Architecture,3,83.16,608682,4,Graduate,No,No,No,2,0,Yes,99.16,96,93,No
+STU00005,23,Male,Region XIII,Yes,Private,BS Business Administration,4,80.48,206562,3,College,No,No,No,7,0,No,94.8,82,80,No
+STU00006,24,Female,Region XII,Yes,Private,BS Nursing,3,97.51,363779,1,Graduate,No,No,No,8,0,No,85.59,91,97,No
+STU00007,18,Male,NCR,No,Private,BS Business Administration,2,78.11,617433,1,Graduate,No,Yes,No,4,0,Yes,98.61,95,83,No
+STU00008,17,Male,Region III,No,Private,BS Social Work,1,92.72,234073,5,College,Yes,No,No,4,1,No,90.48,96,81,Yes
+STU00009,22,Female,Region V,No,Public,BS Education,3,92.69,51531,0,High School,No,No,No,4,3,No,90.37,84,90,Yes
+STU00010,22,Male,Region VII,No,Private,BS Computer Science,4,96.23,386456,5,College,No,No,No,8,0,No,90.7,84,90,No
+STU00011,22,Female,NCR,Yes,Public,BS Information Technology,1,87.96,237028,5,Elementary,No,No,No,8,2,Yes,95.41,85,93,Yes
+STU00012,18,Female,Region I,No,Private,BS Accountancy,1,84.81,408144,5,Elementary,No,No,No,7,3,Yes,96.28,83,98,No
+STU00013,24,Male,Region X,No,Public,BS Mathematics,4,89.55,630363,4,College,No,No,No,2,2,No,97.96,83,95,No
+STU00014,24,Female,Region XIII,Yes,Public,BS Social Work,3,93.1,411492,0,Elementary,No,No,Yes,2,2,No,87.62,87,82,No
+STU00015,23,Male,Region VIII,Yes,Public,BS Architecture,3,95.01,117244,5,Graduate,No,No,No,8,1,No,94.73,92,81,Yes
+STU00016,24,Female,Region V,Yes,Public,BS Accountancy,2,78.53,585460,0,High School,No,No,No,4,2,Yes,95.82,99,86,No
+STU00017,20,Female,CAR,No,Private,BS Nursing,1,94.73,91573,0,Elementary,No,No,No,6,0,No,97.66,84,96,No
+STU00018,19,Female,Region XIII,No,Public,BS Information Technology,2,81.86,533185,2,College,No,No,No,6,2,Yes,99.13,84,92,No
+STU00019,18,Female,Region IX,Yes,Public,BS Social Work,3,94.56,70035,3,College,No,No,No,8,0,No,88.64,85,81,No
+STU00020,24,Male,Region XIII,No,Private,BS Social Work,1,85.2,442034,0,High School,No,No,Yes,1,3,No,96.39,84,88,No
+STU00021,22,Male,Region IX,No,Private,BS Nursing,2,97.54,211539,4,Elementary,No,Yes,No,7,2,No,93.29,84,100,Yes
+STU00022,20,Female,Region IV-A,Yes,Private,BS Nursing,4,76.21,384378,0,College,No,No,No,7,3,No,99.92,86,96,No
+STU00023,18,Male,Region IV-B,Yes,Private,BS Information Technology,4,90.29,260406,2,Elementary,No,No,No,7,1,No,93.01,93,92,No
+STU00024,22,Female,Region V,No,Public,BS Architecture,3,79.84,59929,0,High School,No,No,No,8,3,No,85.46,83,87,No
+STU00025,20,Female,NCR,Yes,Private,BS Computer Science,2,89.7,54617,1,College,No,Yes,No,6,2,No,92.21,95,85,Yes
+STU00026,24,Female,Region III,Yes,Public,BS Agriculture,1,78.44,415027,4,Graduate,No,No,No,5,0,Yes,94.41,92,97,No
+STU00027,17,Male,Region III,Yes,Private,BS Social Work,1,97.75,309236,5,Graduate,No,No,No,5,1,No,95.81,100,88,No
+STU00028,23,Male,CAR,Yes,Private,BS Nursing,2,82.67,644806,5,College,No,No,Yes,3,0,No,93.38,96,88,No
+STU00029,22,Male,Region V,Yes,Private,BS Architecture,2,83.99,496108,1,High School,No,No,Yes,5,2,No,89.01,100,80,No
+STU00030,21,Female,Region V,Yes,Public,BS Mathematics,2,87.75,86953,0,Graduate,No,No,No,3,2,No,90.63,84,81,Yes
+STU00031,24,Female,BARMM,Yes,Private,BS Engineering,4,78.02,461640,2,College,No,No,No,8,0,No,92.89,89,89,No
+STU00032,23,Female,BARMM,Yes,Private,BS Nursing,3,93.5,199232,5,College,No,No,No,1,3,No,89.37,86,99,No
+STU00033,23,Female,Region VI,No,Private,BS Information Technology,4,82.95,126040,4,Elementary,No,Yes,No,7,1,No,91.36,82,97,Yes
+STU00034,23,Female,Region XI,Yes,Private,BS Information Technology,1,92.06,327450,4,Graduate,No,No,No,5,0,No,85.82,81,98,No
+STU00035,23,Female,Region VI,Yes,Public,BS Nursing,1,80.13,178476,3,High School,Yes,No,No,7,2,No,95.15,93,95,Yes
+STU00036,18,Male,Region VIII,Yes,Private,BS Psychology,1,81.81,161709,0,Elementary,No,Yes,No,5,3,No,95.33,91,81,No
+STU00037,20,Male,Region IV-B,No,Public,BS Social Work,3,75.45,296905,4,High School,No,No,No,8,2,Yes,98.11,87,93,No
+STU00038,23,Male,Region IX,Yes,Private,BS Social Work,4,86.65,637217,2,Graduate,Yes,No,No,2,1,Yes,91.95,95,95,No
+STU00039,17,Male,Region II,Yes,Private,BS Psychology,1,79.78,449042,2,Elementary,No,No,No,2,0,No,91.69,89,98,No
+STU00040,23,Female,Region III,Yes,Public,BS Nursing,1,95.09,558145,3,Graduate,No,No,No,7,0,No,93.5,88,97,No
+STU00041,22,Male,Region VII,Yes,Private,BS Education,2,93.62,399033,3,Elementary,No,No,No,4,3,No,93.89,87,84,No
+STU00042,19,Female,Region IV-B,Yes,Public,BS Computer Science,2,83.84,632751,0,Graduate,No,No,No,5,1,No,94.65,97,93,No
+STU00043,17,Male,Region VI,Yes,Public,BS Information Technology,1,81.19,219326,0,High School,No,No,Yes,2,0,No,90.36,86,94,Yes
+STU00044,21,Male,Region X,Yes,Public,BS Business Administration,4,78.78,292677,1,Graduate,No,No,Yes,1,2,No,88.71,84,99,No
+STU00045,17,Male,Region XI,No,Public,BS Education,3,97.43,297571,0,Graduate,No,No,Yes,3,0,Yes,85.81,84,88,Yes
+STU00046,18,Male,Region VI,Yes,Private,BS Nursing,4,77.06,535965,1,Elementary,No,No,No,8,0,No,89.24,95,99,No
+STU00047,20,Male,Region XII,Yes,Private,BS Architecture,1,78.34,125473,4,Graduate,No,No,No,4,3,No,91.99,92,100,No
+STU00048,22,Female,NCR,Yes,Private,BS Mathematics,3,82.55,310265,4,High School,No,No,No,1,0,Yes,99.18,100,94,No
+STU00049,19,Male,BARMM,No,Public,BS Mathematics,3,97.37,152594,0,Elementary,No,Yes,No,1,1,No,88.65,91,85,Yes
+STU00050,21,Male,Region X,Yes,Public,BS Education,3,94.29,111788,0,College,No,No,No,2,0,No,98.41,96,84,Yes
+STU00051,24,Male,NCR,Yes,Private,BS Agriculture,3,93.26,546242,3,High School,No,No,No,4,0,No,99.31,99,97,No
+STU00052,19,Male,Region XI,No,Private,BS Accountancy,3,81.42,192271,3,College,No,No,No,6,0,Yes,94.06,100,98,No
+STU00053,17,Female,Region XIII,Yes,Public,BS Nursing,2,75.52,391358,0,High School,No,No,No,7,0,No,87.18,92,100,No
+STU00054,19,Male,Region II,No,Private,BS Computer Science,2,86.04,80397,0,College,No,No,Yes,7,1,No,92.4,87,80,Yes
+STU00055,23,Female,Region III,Yes,Private,BS Psychology,2,95.25,133138,3,High School,No,No,No,1,0,No,99.97,91,100,Yes
+STU00056,19,Female,Region XIII,Yes,Private,BS Business Administration,4,83.6,363168,0,Elementary,No,No,No,4,3,No,88.42,87,94,No
+STU00057,21,Female,Region VI,Yes,Public,BS Computer Science,1,83.08,117106,2,Elementary,No,No,No,7,1,No,96.94,97,97,Yes
+STU00058,22,Male,Region IV-B,Yes,Private,BS Computer Science,2,83.01,311143,0,Graduate,No,No,No,6,1,Yes,91.77,92,96,No
+STU00059,22,Male,Region XII,No,Private,BS Information Technology,2,81.81,413795,0,College,No,No,No,8,3,No,93.46,97,89,No
+STU00060,23,Male,NCR,No,Public,BS Engineering,4,88.4,104314,3,Graduate,No,No,No,2,2,No,87.04,99,84,Yes
+STU00061,19,Female,Region VI,Yes,Private,BS Biology,2,79.47,444204,2,College,No,No,No,8,0,Yes,98.04,84,97,No
+STU00062,18,Female,Region XII,Yes,Private,BS Accountancy,3,88.2,441884,4,High School,No,No,No,7,3,No,92.32,91,98,No
+STU00063,20,Female,Region II,No,Public,BS Nursing,4,82.6,458072,5,Graduate,No,No,No,6,2,No,87.34,98,89,No
+STU00064,23,Female,Region XII,Yes,Private,BS Social Work,1,93.85,540366,5,Graduate,No,No,Yes,8,2,No,97.5,93,99,No
+STU00065,19,Male,Region IV-A,Yes,Public,BS Agriculture,3,86.9,85693,3,Elementary,No,No,No,3,0,No,87.98,83,89,Yes
+STU00066,19,Male,Region I,Yes,Private,BS Biology,1,82.61,399342,4,College,No,No,No,4,0,No,94.64,84,89,No
+STU00067,19,Male,Region XIII,Yes,Public,BS Agriculture,3,96.62,636873,5,Graduate,No,No,No,5,2,No,98.57,96,97,No
+STU00068,18,Male,Region IX,No,Public,BS Engineering,4,77.57,555797,2,Graduate,No,No,No,4,0,No,97.64,94,81,No
+STU00069,20,Female,Region IV-A,Yes,Private,BS Architecture,4,86.93,134361,2,High School,No,No,No,5,2,Yes,91.52,85,83,No
+STU00070,20,Female,Region XI,Yes,Public,BS Information Technology,3,89.05,350540,3,Graduate,No,No,No,5,1,No,92.89,81,93,No
+STU00071,19,Female,Region V,Yes,Private,BS Architecture,2,97.66,331563,1,Graduate,No,No,No,4,0,Yes,90.34,92,89,No
+STU00072,17,Male,Region XII,Yes,Public,BS Information Technology,1,78.92,517190,5,Graduate,No,No,No,2,3,No,97.12,82,93,No
+STU00073,20,Female,Region XI,No,Private,BS Engineering,1,80.16,221056,5,College,No,Yes,No,6,2,Yes,87.1,87,92,Yes
+STU00074,17,Male,CAR,Yes,Public,BS Nursing,1,90.71,166704,3,High School,No,No,Yes,4,3,Yes,94.64,89,100,Yes
+STU00075,22,Male,Region IV-B,No,Public,BS Social Work,2,84.98,85617,2,Graduate,No,No,No,5,3,No,89.66,81,82,No
+STU00076,20,Male,Region X,Yes,Public,BS Social Work,2,78.96,198030,0,Elementary,No,No,No,7,0,Yes,96.26,83,90,No
+STU00077,17,Female,Region XI,Yes,Public,BS Accountancy,1,94.23,367590,5,College,No,Yes,Yes,3,0,No,99.89,80,92,No
+STU00078,22,Male,Region V,No,Private,BS Engineering,1,94.46,129205,0,College,No,No,No,8,0,No,92.91,96,96,Yes
+STU00079,21,Female,Region III,Yes,Public,BS Business Administration,2,92.12,421897,2,Graduate,No,No,No,2,1,Yes,87.92,95,83,No
+STU00080,24,Male,Region XI,No,Private,BS Accountancy,1,77.88,56614,4,High School,No,No,No,7,0,No,92.49,96,91,No
+STU00081,18,Male,Region XII,Yes,Private,BS Computer Science,2,92.9,112254,4,Graduate,No,No,No,2,0,No,85.94,91,95,Yes
+STU00082,17,Male,Region VI,No,Private,BS Mathematics,2,81.32,185355,5,High School,No,No,No,8,2,No,89.82,91,91,No
+STU00083,18,Female,Region VI,Yes,Private,BS Nursing,4,87.39,381754,0,High School,No,No,No,2,0,No,87.59,82,97,No
+STU00084,17,Female,Region IV-A,Yes,Public,BS Psychology,4,96.18,371198,4,Graduate,No,No,No,4,1,No,99.58,89,87,No
+STU00085,20,Female,Region V,Yes,Private,BS Engineering,3,89.3,312314,2,Graduate,No,No,No,8,1,No,85.03,88,90,No
+STU00086,24,Male,Region III,No,Public,BS Business Administration,4,84.57,382382,3,College,No,Yes,No,3,3,Yes,89.05,90,100,No
+STU00087,20,Male,Region I,Yes,Public,BS Accountancy,1,90.18,387382,3,Elementary,No,No,No,1,0,Yes,88.92,81,83,No
+STU00088,21,Male,Region I,No,Private,BS Agriculture,3,77.22,58274,4,College,No,Yes,Yes,5,2,No,94.98,88,91,No
+STU00089,22,Female,Region VI,No,Public,BS Information Technology,4,89.44,301501,3,College,No,No,No,8,0,Yes,91.97,81,82,No
+STU00090,21,Female,Region II,Yes,Public,BS Social Work,1,96.44,162612,5,Elementary,No,No,Yes,6,3,No,88.07,88,83,Yes
+STU00091,19,Male,Region IX,Yes,Public,BS Psychology,3,79.74,85243,4,Elementary,No,No,No,3,2,Yes,90.09,92,95,No
+STU00092,19,Male,Region X,Yes,Private,BS Social Work,2,82.76,520789,3,High School,No,No,No,3,0,No,85.69,94,97,No
+STU00093,23,Male,CAR,No,Private,BS Accountancy,2,90.05,325308,1,High School,No,No,No,1,1,No,98.54,89,100,No
+STU00094,17,Male,BARMM,Yes,Public,BS Information Technology,3,84.96,305489,5,Elementary,No,Yes,No,4,3,No,85.28,96,92,Yes
+STU00095,18,Female,Region IV-A,No,Private,BS Engineering,3,87.87,505848,1,Graduate,No,No,No,7,1,No,93.96,82,85,No
+STU00096,18,Male,Region VIII,No,Public,BS Engineering,4,94.78,549719,2,High School,No,No,No,3,0,No,88,100,84,No
+STU00097,19,Female,BARMM,Yes,Private,BS Biology,2,93.66,582556,0,College,Yes,No,No,2,3,Yes,95.05,87,92,No
+STU00098,18,Male,Region I,Yes,Private,BS Information Technology,2,90.03,87358,2,Elementary,No,No,No,4,1,No,90.4,94,84,Yes
+STU00099,19,Male,Region XI,Yes,Public,BS Agriculture,2,81.11,220888,3,Elementary,Yes,No,No,8,0,No,99.18,83,97,Yes
+STU00100,23,Female,Region VIII,No,Public,BS Engineering,3,97.84,628939,4,Graduate,No,No,No,6,0,No,86.21,83,89,No
+STU00101,21,Female,Region IV-A,Yes,Private,BS Social Work,1,80.12,333515,0,High School,No,No,No,7,2,No,86.52,99,82,No
+STU00102,18,Male,Region XIII,No,Private,BS Psychology,2,88.31,170985,0,Graduate,No,No,Yes,3,2,No,97.59,94,94,Yes
+STU00103,19,Female,NCR,No,Public,BS Architecture,4,76.65,318625,0,High School,Yes,No,No,1,3,No,95.16,89,83,No
+STU00104,17,Male,Region IV-B,No,Public,BS Social Work,1,95.54,538440,0,College,No,No,No,3,3,Yes,85.67,92,90,No
+STU00105,17,Female,Region V,Yes,Public,BS Education,2,85.57,605780,4,Elementary,No,Yes,No,4,2,No,93.51,96,80,No
+STU00106,24,Female,Region XII,Yes,Private,BS Computer Science,2,81.65,226978,4,Graduate,No,No,No,2,0,No,89.51,95,95,No
+STU00107,19,Male,Region I,No,Public,BS Information Technology,1,83.44,623471,3,Graduate,No,No,No,8,1,Yes,93.19,82,93,No
+STU00108,22,Female,Region XI,No,Private,BS Mathematics,4,77.92,199426,0,Elementary,No,No,No,6,0,Yes,99.26,98,95,No
+STU00109,23,Female,Region X,No,Private,BS Information Technology,2,92.13,489991,0,Elementary,No,No,No,2,3,No,95.43,92,83,No
+STU00110,24,Male,Region IV-A,Yes,Public,BS Computer Science,3,79.4,187526,5,Graduate,No,No,Yes,4,0,No,98.93,90,84,No
+STU00111,22,Female,Region XII,Yes,Private,BS Social Work,1,81.87,269885,0,Elementary,No,No,No,4,1,No,95.37,88,92,No
+STU00112,17,Male,Region IV-A,No,Private,BS Education,2,94,410495,3,Graduate,No,No,No,5,2,Yes,99.69,85,94,No
+STU00113,19,Female,Region IV-A,Yes,Public,BS Computer Science,2,80.29,321936,3,Graduate,No,No,No,6,1,No,97.82,88,83,No
+STU00114,19,Male,NCR,Yes,Private,BS Accountancy,1,80.09,505572,5,Elementary,Yes,No,No,2,0,No,96.57,95,98,No
+STU00115,20,Male,Region VIII,Yes,Public,BS Engineering,2,82.69,453928,4,Graduate,No,No,No,2,2,Yes,87.98,85,80,No
+STU00116,22,Female,NCR,No,Private,BS Agriculture,3,85.46,154943,0,High School,No,No,No,2,1,No,89.59,97,87,No
+STU00117,20,Female,Region IX,No,Private,BS Mathematics,2,77.25,536905,4,Graduate,No,No,No,5,2,Yes,91.58,88,89,No
+STU00118,24,Female,Region XII,No,Public,BS Biology,1,84.05,553764,0,Graduate,No,No,No,2,2,No,85.28,88,84,No
+STU00119,21,Female,Region XIII,No,Private,BS Engineering,4,87.29,467248,0,College,No,No,No,1,2,Yes,95.62,90,100,No
+STU00120,21,Male,Region IV-A,No,Public,BS Engineering,3,90.81,365539,0,Elementary,No,No,Yes,3,2,No,88.28,86,95,Yes
+STU00121,19,Female,Region XII,No,Private,BS Psychology,1,93.65,644555,0,Graduate,No,No,No,7,0,No,91.66,99,87,No
+STU00122,20,Female,Region II,No,Public,BS Accountancy,2,79.94,356600,5,Elementary,No,No,No,8,3,Yes,98.6,96,84,No
+STU00123,20,Female,Region V,No,Public,BS Nursing,4,92.22,459268,3,High School,No,No,No,3,0,No,87.97,91,86,No
+STU00124,21,Female,NCR,Yes,Private,BS Nursing,2,80.92,275522,0,Graduate,No,No,Yes,5,2,No,98.79,86,94,No
+STU00125,24,Male,BARMM,Yes,Public,BS Psychology,2,76.85,318329,0,Graduate,No,No,No,5,3,Yes,89.97,86,90,No
+STU00126,23,Male,Region II,No,Public,BS Biology,3,75.94,615568,2,High School,No,Yes,No,8,3,No,90.84,85,98,No
+STU00127,19,Female,Region V,No,Public,BS Engineering,2,94.14,377279,2,Graduate,No,No,No,5,2,No,94.75,80,95,No
+STU00128,21,Male,Region IX,Yes,Public,BS Psychology,3,91.76,223675,1,Elementary,No,No,No,2,0,No,95.69,82,88,No
+STU00129,18,Male,Region IX,No,Private,BS Engineering,1,95.47,154306,5,Elementary,No,No,No,6,0,No,93.73,88,95,Yes
+STU00130,18,Female,CAR,No,Private,BS Social Work,1,86.2,207234,4,Graduate,No,No,No,6,3,Yes,97.48,81,92,No
+STU00131,19,Female,Region II,No,Public,BS Information Technology,1,80.26,125004,2,Elementary,No,No,No,1,2,No,96.52,92,86,No
+STU00132,22,Male,NCR,No,Public,BS Mathematics,4,75.25,544702,4,Elementary,No,No,No,8,0,No,89.03,89,84,No
+STU00133,19,Female,Region XII,Yes,Public,BS Mathematics,4,77.58,287027,0,Graduate,No,No,No,2,0,No,94.82,81,88,No
+STU00134,21,Female,Region XI,Yes,Private,BS Accountancy,3,96.31,131324,1,Elementary,No,No,No,8,2,No,87.69,100,98,Yes
+STU00135,19,Male,Region IV-A,Yes,Private,BS Nursing,3,92.35,383497,5,High School,No,No,No,3,2,No,90.21,92,80,No
+STU00136,17,Female,Region IX,No,Public,BS Mathematics,2,79.83,359155,5,Elementary,No,Yes,No,5,1,Yes,92.16,90,97,No
+STU00137,20,Male,BARMM,No,Public,BS Accountancy,4,78.48,464619,0,High School,No,No,No,1,3,Yes,95.67,93,81,No
+STU00138,17,Female,Region I,Yes,Public,BS Accountancy,1,82.15,301629,1,Elementary,No,No,No,7,3,No,96.13,89,97,No
+STU00139,24,Female,NCR,Yes,Private,BS Agriculture,2,93.93,196370,0,College,No,No,No,6,1,No,94.71,89,86,Yes
+STU00140,18,Female,CAR,No,Private,BS Information Technology,2,83.15,292965,5,College,No,No,No,6,3,Yes,99.52,91,100,No
+STU00141,24,Female,Region IX,No,Public,BS Nursing,1,85.06,412351,4,High School,No,No,No,1,2,No,87.26,91,90,No
+STU00142,24,Female,Region XI,Yes,Private,BS Mathematics,4,95.64,72861,4,Elementary,No,No,No,7,2,No,85,88,92,Yes
+STU00143,20,Female,NCR,Yes,Public,BS Accountancy,4,90.81,528622,0,Graduate,No,No,Yes,6,0,Yes,98.72,86,83,No
+STU00144,23,Female,Region II,No,Private,BS Nursing,2,75.02,359197,1,College,No,No,Yes,2,1,No,92.35,84,98,No
+STU00145,23,Female,Region IX,No,Private,BS Education,4,85.68,185503,2,Elementary,No,No,No,2,1,No,90.35,87,89,No
+STU00146,24,Male,Region XII,Yes,Public,BS Biology,1,80.86,489670,1,High School,No,No,No,1,0,No,90.34,91,88,No
+STU00147,22,Female,Region XI,Yes,Public,BS Psychology,3,97.59,291539,1,Graduate,No,No,No,5,1,No,90.46,83,96,No
+STU00148,20,Female,Region I,Yes,Public,BS Business Administration,1,88.53,619322,4,Elementary,Yes,No,No,5,2,No,93.29,89,83,No
+STU00149,22,Female,Region XI,Yes,Public,BS Computer Science,4,87.82,332329,0,College,No,Yes,Yes,7,0,No,98.67,96,85,Yes
+STU00150,24,Male,Region VII,Yes,Private,BS Architecture,3,92.67,643087,3,Graduate,No,No,No,3,3,No,91.72,98,82,No
+STU00151,19,Female,Region II,Yes,Public,BS Computer Science,3,89.67,230661,4,Elementary,No,No,No,1,0,Yes,90.77,100,96,Yes
+STU00152,19,Male,Region III,Yes,Private,BS Education,3,78.43,205960,3,College,No,No,No,4,3,Yes,95.84,99,93,No
+STU00153,21,Male,CAR,No,Public,BS Business Administration,3,84.24,426194,4,Graduate,No,No,Yes,2,1,Yes,85.58,86,93,No
+STU00154,20,Male,Region X,No,Public,BS Psychology,2,97.54,200164,4,Elementary,No,No,No,8,2,Yes,90.7,86,99,Yes
+STU00155,23,Female,Region IX,Yes,Private,BS Social Work,3,95.56,92263,4,Elementary,No,No,No,5,0,No,85.2,88,83,No
+STU00156,17,Male,Region I,Yes,Private,BS Information Technology,3,95.08,344207,3,High School,No,No,No,6,0,No,95.31,86,92,No
+STU00157,21,Male,Region IV-A,No,Private,BS Business Administration,4,82.92,318523,2,Graduate,No,No,No,2,1,No,99.78,81,85,No
+STU00158,22,Male,NCR,Yes,Private,BS Computer Science,3,92.61,447468,3,Elementary,No,No,Yes,7,3,No,86.05,96,81,Yes
+STU00159,21,Male,Region XII,No,Private,BS Nursing,3,93.06,268871,0,Elementary,No,No,No,1,3,No,86.68,84,100,No
+STU00160,21,Female,Region II,Yes,Private,BS Architecture,2,76.22,539592,5,Graduate,No,No,No,6,2,Yes,97.13,82,98,No
+STU00161,23,Female,NCR,No,Public,BS Education,3,92.02,320049,1,College,No,No,No,1,0,Yes,93.86,100,99,Yes
+STU00162,20,Male,Region VIII,No,Private,BS Education,3,90.42,458377,2,High School,Yes,No,No,5,2,No,90.9,96,97,Yes
+STU00163,19,Female,Region VII,Yes,Private,BS Information Technology,4,95,269969,4,College,No,No,Yes,2,2,No,89.4,98,83,Yes
+STU00164,23,Male,BARMM,Yes,Private,BS Engineering,1,86.07,621657,4,College,No,No,No,1,3,No,86.99,81,94,No
+STU00165,21,Female,Region XI,No,Private,BS Agriculture,3,95.53,524000,2,High School,Yes,No,No,2,3,No,85.18,94,84,Yes
+STU00166,20,Female,NCR,No,Public,BS Nursing,1,85.21,156437,1,Elementary,Yes,No,Yes,6,2,Yes,96.95,87,80,Yes
+STU00167,23,Female,Region X,Yes,Public,BS Biology,1,81.47,66031,0,College,No,No,No,4,0,No,99.63,85,81,No
+STU00168,21,Male,NCR,Yes,Public,BS Engineering,1,89.7,90844,0,Elementary,No,No,No,1,2,No,94.97,80,92,Yes
+STU00169,24,Male,Region XII,No,Private,BS Business Administration,2,80.19,547415,5,Graduate,No,No,No,5,2,No,98.82,81,92,No
+STU00170,17,Female,Region VIII,No,Public,BS Nursing,3,94.03,68990,3,Elementary,No,No,No,8,2,No,97.94,85,90,Yes
+STU00171,24,Male,Region IV-A,Yes,Private,BS Business Administration,1,82.42,560976,0,High School,No,No,No,7,3,No,87.43,81,97,No
+STU00172,23,Male,Region XI,Yes,Public,BS Engineering,1,97.94,539138,0,Graduate,No,No,No,1,2,No,85.35,82,85,No
+STU00173,19,Male,Region I,Yes,Public,BS Agriculture,3,89.43,571897,4,College,No,No,No,3,0,Yes,90.23,82,92,No
+STU00174,20,Male,Region IV-B,Yes,Private,BS Nursing,3,97.66,416464,3,College,No,No,No,2,1,Yes,85.3,85,86,No
+STU00175,19,Male,Region XI,Yes,Public,BS Biology,4,82.48,143182,3,Graduate,Yes,No,Yes,7,0,No,92.54,80,85,No
+STU00176,19,Female,Region III,No,Public,BS Nursing,2,90.57,151541,4,High School,No,No,Yes,5,0,No,89.4,85,83,Yes
+STU00177,24,Male,Region XI,Yes,Public,BS Mathematics,2,79.69,278264,0,High School,No,No,No,5,1,Yes,88.89,100,82,No
+STU00178,21,Male,Region IV-B,Yes,Private,BS Mathematics,3,88.01,577072,5,High School,No,No,No,4,2,No,86.57,92,88,No
+STU00179,21,Male,NCR,Yes,Private,BS Psychology,4,96.47,168442,4,Graduate,Yes,No,No,8,2,No,93.54,81,88,Yes
+STU00180,23,Female,Region IV-B,No,Private,BS Social Work,2,89.76,109468,1,College,No,Yes,No,2,2,Yes,89.64,96,98,Yes
+STU00181,22,Female,BARMM,No,Private,BS Mathematics,1,91.05,523806,4,High School,No,No,No,4,0,No,86.56,91,96,No
+STU00182,17,Female,Region II,Yes,Public,BS Agriculture,2,82.56,441231,5,Elementary,No,No,No,6,0,No,95.29,85,88,No
+STU00183,17,Female,Region V,Yes,Public,BS Engineering,1,79.02,311148,1,Elementary,No,No,No,5,1,No,90.88,87,100,No
+STU00184,17,Female,Region IX,No,Public,BS Social Work,2,95.98,308436,0,Graduate,No,Yes,No,4,1,Yes,88.06,86,94,Yes
+STU00185,21,Female,Region VIII,Yes,Public,BS Information Technology,2,88.89,278183,4,Elementary,No,No,No,5,3,Yes,85.96,97,97,Yes
+STU00186,24,Male,Region XII,No,Private,BS Agriculture,4,89.14,527762,4,Graduate,No,No,No,7,2,Yes,94.66,85,81,No
+STU00187,18,Female,Region III,Yes,Public,BS Psychology,2,96.05,104663,0,Elementary,No,Yes,No,8,1,No,96.65,93,85,Yes
+STU00188,22,Male,CAR,Yes,Public,BS Mathematics,3,93.2,282935,1,Elementary,No,No,No,6,2,No,94.14,99,84,Yes
+STU00189,22,Male,Region V,Yes,Private,BS Engineering,2,77.86,282568,4,Elementary,No,No,No,1,2,No,97.27,96,93,No
+STU00190,22,Female,Region XII,No,Private,BS Accountancy,3,95.11,386886,0,High School,No,Yes,No,1,2,No,95.11,96,81,Yes
+STU00191,17,Female,Region XII,Yes,Private,BS Biology,2,76.25,121063,5,Graduate,No,No,No,8,0,No,88.57,92,96,No
+STU00192,17,Male,Region XI,No,Public,BS Agriculture,4,79.42,259974,0,High School,No,No,Yes,4,1,Yes,99.49,85,85,No
+STU00193,20,Male,Region VIII,Yes,Private,BS Business Administration,1,93.27,295713,4,Graduate,No,No,No,2,0,No,85.35,97,85,No
+STU00194,17,Male,Region III,No,Public,BS Biology,4,90.24,89550,2,College,No,No,Yes,5,2,Yes,90.88,96,92,Yes
+STU00195,23,Female,Region XIII,No,Private,BS Social Work,3,81.86,140091,0,Elementary,No,No,No,8,1,Yes,92.93,88,89,No
+STU00196,24,Female,NCR,Yes,Public,BS Mathematics,2,83.99,398298,2,High School,No,No,No,6,3,Yes,91.14,95,94,No
+STU00197,22,Female,Region VIII,Yes,Public,BS Agriculture,4,75.92,458532,0,Graduate,No,Yes,No,5,1,No,92.96,90,90,No
+STU00198,23,Female,Region I,No,Public,BS Education,1,93.22,161584,4,High School,No,No,No,7,1,No,94.08,92,98,Yes
+STU00199,19,Male,Region IV-B,No,Private,BS Agriculture,1,89.19,494772,0,High School,No,No,No,6,3,No,89.22,91,82,No
+STU00200,17,Male,Region V,No,Public,BS Psychology,3,83.94,622723,0,High School,No,No,No,4,1,Yes,86.29,89,84,No
+STU00201,21,Male,Region V,Yes,Public,BS Business Administration,2,90.65,340921,1,Elementary,No,No,Yes,6,0,Yes,92.3,93,93,Yes
+STU00202,21,Female,NCR,Yes,Public,BS Biology,3,81.66,540141,2,High School,No,No,No,7,2,No,85.59,80,84,No
+STU00203,18,Male,Region XI,Yes,Private,BS Information Technology,2,90.49,304215,2,College,No,Yes,No,7,1,No,92.01,82,81,Yes
+STU00204,19,Female,Region I,Yes,Public,BS Psychology,3,76.47,455256,3,College,No,No,No,4,0,No,90.2,98,91,No
+STU00205,19,Female,Region IV-A,No,Public,BS Agriculture,3,97.61,358460,0,College,No,No,No,4,0,No,94.04,89,97,Yes
+STU00206,22,Male,Region II,Yes,Private,BS Accountancy,3,89.48,543136,4,Elementary,No,No,Yes,2,2,No,89.64,82,91,No
+STU00207,24,Female,Region XII,No,Private,BS Accountancy,3,88.86,189132,0,Graduate,No,No,No,7,2,Yes,91.19,85,100,No
+STU00208,20,Female,Region IX,Yes,Public,BS Computer Science,3,81.55,138417,3,College,Yes,No,No,4,2,Yes,96.61,97,93,Yes
+STU00209,18,Female,Region IV-A,No,Private,BS Mathematics,2,94.8,299039,1,High School,No,No,No,8,2,No,88.01,100,89,Yes
+STU00210,18,Male,Region IV-B,Yes,Public,BS Psychology,1,76.34,422148,1,Graduate,No,No,No,1,1,Yes,85.01,95,92,No
+STU00211,19,Female,Region VIII,Yes,Public,BS Engineering,4,93.71,191511,3,High School,No,No,No,5,0,No,95.04,81,86,Yes
+STU00212,21,Male,NCR,No,Public,BS Business Administration,2,84.83,75522,1,Graduate,No,No,No,1,2,No,98.44,96,84,No
+STU00213,23,Male,Region IV-B,No,Public,BS Business Administration,3,83.36,555384,2,High School,No,Yes,No,6,1,Yes,96.61,94,94,No
+STU00214,20,Female,Region VIII,Yes,Private,BS Social Work,4,93.87,501260,0,High School,No,No,No,1,2,No,99.22,89,81,No
+STU00215,19,Female,Region I,No,Public,BS Information Technology,1,78.96,523806,0,College,No,No,No,1,3,No,87.38,92,99,No
+STU00216,20,Male,Region IV-B,No,Public,BS Mathematics,1,76.39,588260,3,High School,No,No,No,6,2,Yes,90.82,89,99,No
+STU00217,23,Male,Region V,No,Private,BS Accountancy,2,87.3,635468,0,High School,No,No,No,6,2,No,86.9,89,94,No
+STU00218,23,Female,BARMM,Yes,Private,BS Nursing,4,75.74,408161,5,College,No,No,No,2,0,Yes,93.23,95,91,No
+STU00219,19,Female,Region II,No,Public,BS Mathematics,3,82.52,430150,2,College,No,No,No,4,3,No,94.98,93,91,No
+STU00220,23,Male,Region XI,No,Public,BS Education,1,91.04,471604,5,High School,No,No,No,5,2,No,93,88,87,No
+STU00221,22,Male,Region III,Yes,Private,BS Computer Science,2,78.3,172527,5,College,No,No,No,1,2,No,96.75,100,89,No
+STU00222,24,Male,Region IX,Yes,Public,BS Mathematics,2,95.47,648450,0,Graduate,No,No,No,8,0,No,94.16,84,94,No
+STU00223,17,Male,Region VI,Yes,Private,BS Computer Science,3,92.23,609182,4,High School,No,No,No,5,0,No,97.03,87,85,No
+STU00224,18,Female,Region V,No,Public,BS Agriculture,3,85.36,58213,2,Graduate,No,No,No,1,0,No,97.65,90,89,Yes
+STU00225,24,Male,Region X,Yes,Private,BS Psychology,2,83.63,91453,2,High School,No,No,No,5,3,No,98.33,84,83,No
+STU00226,21,Female,NCR,No,Public,BS Agriculture,4,97.71,391805,0,College,No,No,No,3,1,No,95.78,80,95,Yes
+STU00227,17,Male,Region XII,No,Public,BS Biology,3,76.96,275822,1,College,No,No,Yes,7,3,Yes,88.54,98,81,No
+STU00228,20,Male,Region XII,No,Public,BS Education,1,93.71,184918,2,Graduate,No,No,No,3,1,No,94.93,80,83,Yes
+STU00229,18,Male,NCR,Yes,Private,BS Architecture,4,80.15,453479,3,Elementary,No,No,No,8,1,No,91.68,87,98,No
+STU00230,21,Female,Region VII,No,Public,BS Nursing,1,93.63,287866,3,Elementary,No,No,No,6,1,Yes,93.47,92,90,No
+STU00231,17,Female,Region VII,Yes,Private,BS Education,2,75.23,419783,1,Elementary,No,No,No,5,0,No,87.27,86,99,No
+STU00232,24,Male,Region VII,No,Private,BS Psychology,3,89.21,361609,1,Graduate,No,No,No,8,1,No,94.7,89,91,No
+STU00233,17,Male,NCR,No,Private,BS Information Technology,2,81.11,278610,0,High School,Yes,No,Yes,3,1,No,89.82,99,92,No
+STU00234,21,Male,Region III,No,Private,BS Social Work,4,95.36,286344,2,College,No,No,No,4,1,Yes,95.69,96,98,No
+STU00235,18,Female,Region XII,Yes,Public,BS Computer Science,4,91.12,289606,1,Elementary,No,No,No,2,0,No,98.39,85,86,No
+STU00236,17,Female,Region XII,No,Public,BS Social Work,3,76.22,582008,4,College,Yes,No,No,5,1,Yes,95.22,90,89,No
+STU00237,22,Male,Region II,Yes,Public,BS Psychology,2,91.73,262896,0,College,No,No,No,5,3,No,87.16,100,100,Yes
+STU00238,20,Female,Region II,Yes,Public,BS Information Technology,4,81.38,131487,4,Elementary,No,No,No,8,0,No,98.8,89,94,No
+STU00239,24,Female,NCR,Yes,Private,BS Architecture,3,86.81,91023,4,Graduate,No,No,No,2,3,No,99.86,93,85,No
+STU00240,20,Male,Region IV-B,Yes,Public,BS Business Administration,4,96.29,280806,5,High School,No,No,No,2,1,No,86.86,81,96,No
+STU00241,21,Female,Region XIII,Yes,Private,BS Agriculture,4,84.7,572698,0,College,No,No,No,8,0,Yes,90.37,84,85,No
+STU00242,24,Male,Region IV-A,No,Private,BS Architecture,3,89.69,254112,5,High School,No,Yes,No,1,3,No,88.19,80,85,No
+STU00243,20,Male,Region VIII,No,Public,BS Information Technology,4,89.46,499045,0,Graduate,No,No,Yes,7,3,Yes,96.92,97,90,No
+STU00244,22,Male,Region VI,No,Private,BS Accountancy,1,82.3,352796,0,High School,No,No,No,4,2,Yes,92.41,98,95,No
+STU00245,24,Male,Region II,Yes,Public,BS Architecture,1,76.25,449108,0,Graduate,No,No,No,4,3,Yes,89.18,94,80,No
+STU00246,17,Female,Region IV-B,Yes,Public,BS Mathematics,2,86.37,566706,3,Elementary,No,No,No,4,1,No,97.98,96,90,No
+STU00247,24,Female,Region IV-A,Yes,Public,BS Mathematics,4,96.5,602000,0,Graduate,No,No,Yes,4,3,No,85.16,97,80,Yes
+STU00248,17,Female,Region VI,No,Private,BS Education,2,84.17,573574,0,Elementary,No,No,No,1,0,No,94.04,91,84,No
+STU00249,23,Female,Region XI,No,Public,BS Agriculture,2,80.89,186905,3,Graduate,No,No,No,8,1,Yes,96.24,98,94,No
+STU00250,22,Female,Region VII,No,Public,BS Engineering,2,84.34,100091,1,Elementary,No,No,No,2,3,Yes,99.62,80,85,No
+STU00251,24,Male,Region VI,No,Public,BS Biology,4,78.09,622672,4,College,No,No,Yes,6,0,No,96.19,85,86,No
+STU00252,20,Female,Region V,Yes,Public,BS Computer Science,3,79.37,495531,1,Graduate,No,No,No,1,3,Yes,88.63,87,88,No
+STU00253,24,Female,CAR,No,Private,BS Information Technology,1,83.26,267615,3,College,No,No,No,5,0,No,96.42,100,93,No
+STU00254,22,Female,BARMM,Yes,Public,BS Business Administration,1,76.04,182281,1,College,No,Yes,No,3,0,No,86.75,93,85,No
+STU00255,17,Female,Region III,No,Private,BS Social Work,1,83.62,475089,0,Graduate,No,No,No,6,0,Yes,90.29,95,96,No
+STU00256,22,Male,BARMM,Yes,Public,BS Psychology,2,76.2,55202,0,College,No,No,No,3,3,No,97.29,87,91,No
+STU00257,20,Male,Region VII,No,Private,BS Architecture,3,91.16,242152,3,High School,No,No,No,3,2,No,88.45,92,81,No
+STU00258,22,Female,Region VII,Yes,Private,BS Information Technology,4,77.1,624386,0,High School,No,No,No,7,1,No,88.65,94,96,No
+STU00259,21,Male,Region IV-B,No,Private,BS Biology,4,78.73,533369,1,Graduate,No,No,No,3,3,No,87.55,97,82,No
+STU00260,23,Female,Region III,Yes,Private,BS Mathematics,3,78.56,187831,4,Elementary,No,No,Yes,7,2,Yes,88.06,83,82,No
+STU00261,17,Male,Region XI,Yes,Public,BS Accountancy,2,82.98,301683,1,College,No,No,No,8,0,Yes,95.16,94,85,No
+STU00262,18,Male,BARMM,No,Public,BS Accountancy,3,80.77,239087,3,Elementary,No,No,No,8,0,No,86.97,85,96,No
+STU00263,20,Female,Region I,Yes,Private,BS Engineering,1,81,428511,4,Graduate,No,No,Yes,5,0,No,89.51,85,100,No
+STU00264,18,Female,Region III,Yes,Private,BS Social Work,2,77.87,587282,1,College,No,No,Yes,5,1,No,93.19,81,81,No
+STU00265,17,Female,Region XI,No,Private,BS Business Administration,1,83.8,361506,0,Graduate,No,Yes,No,8,1,Yes,85.37,90,84,No
+STU00266,23,Female,NCR,No,Private,BS Nursing,1,87.11,642425,2,High School,No,No,Yes,3,1,No,87.86,87,90,No
+STU00267,18,Male,CAR,Yes,Public,BS Architecture,4,94.84,618732,4,High School,No,No,No,2,2,No,96.59,85,96,No
+STU00268,19,Female,Region VI,Yes,Private,BS Nursing,4,84.1,585884,5,Elementary,No,No,No,7,0,No,85.53,81,87,No
+STU00269,19,Male,Region IX,No,Public,BS Information Technology,2,95.61,399350,1,College,No,No,No,5,0,No,96.63,92,87,No
+STU00270,17,Male,Region III,No,Private,BS Computer Science,4,76.61,529331,3,Graduate,No,No,No,7,1,Yes,93.27,80,86,No
+STU00271,20,Female,Region XI,No,Public,BS Information Technology,1,91.92,367211,2,Elementary,No,No,No,4,3,Yes,98.56,94,94,Yes
+STU00272,22,Female,Region V,No,Public,BS Education,1,82.32,69625,4,High School,No,No,No,4,1,No,86.93,89,91,No
+STU00273,21,Female,Region II,Yes,Public,BS Information Technology,3,88.28,605697,1,Elementary,No,No,No,2,3,No,98.3,92,99,No
+STU00274,18,Female,Region IX,Yes,Private,BS Business Administration,1,88.68,409810,3,High School,No,No,No,6,0,Yes,90.68,99,83,No
+STU00275,19,Male,Region VII,Yes,Private,BS Biology,1,76.46,68451,1,College,No,No,No,5,1,No,88.1,99,85,No
+STU00276,22,Male,Region XII,Yes,Private,BS Accountancy,4,78.48,585241,2,College,No,Yes,No,8,3,No,86.36,98,88,No
+STU00277,18,Female,Region V,Yes,Private,BS Information Technology,1,87.62,533633,0,High School,No,No,No,4,3,No,90.55,84,88,No
+STU00278,24,Male,Region III,Yes,Public,BS Education,1,96.09,122851,2,High School,No,No,No,6,0,Yes,87.95,91,93,Yes
+STU00279,21,Male,Region XIII,No,Private,BS Accountancy,2,90.91,358375,0,Elementary,No,No,No,2,1,No,94.67,86,80,No
+STU00280,18,Male,Region IV-A,Yes,Private,BS Accountancy,3,85.14,221969,5,Graduate,No,No,Yes,4,2,Yes,96.05,90,90,Yes
+STU00281,18,Male,CAR,Yes,Public,BS Education,1,79.21,96102,0,Graduate,No,No,No,4,0,No,88.74,86,84,No
+STU00282,23,Male,CAR,No,Public,BS Information Technology,3,91.86,611756,5,College,Yes,No,Yes,3,2,No,89.66,94,83,Yes
+STU00283,21,Male,Region X,No,Public,BS Nursing,4,95.08,582472,4,Graduate,No,No,No,7,2,No,95.75,96,81,No
+STU00284,17,Male,CAR,Yes,Public,BS Psychology,1,75.71,50926,5,College,No,No,No,8,1,No,91.84,84,81,No
+STU00285,23,Male,Region VI,Yes,Private,BS Mathematics,1,82.88,297792,3,College,No,No,No,1,2,No,87.26,94,81,No
+STU00286,21,Female,Region VII,Yes,Private,BS Business Administration,1,88.18,593859,0,Elementary,No,Yes,No,3,3,Yes,89.48,92,100,No
+STU00287,24,Male,Region III,Yes,Private,BS Biology,4,80.82,241810,4,Elementary,No,No,No,5,0,Yes,90.73,99,96,No
+STU00288,19,Male,CAR,No,Public,BS Computer Science,1,75.3,147779,1,Elementary,No,No,Yes,5,0,No,85.49,85,98,No
+STU00289,17,Male,Region I,No,Public,BS Engineering,3,92.61,286931,0,Elementary,No,No,No,4,0,Yes,91.56,87,80,No
+STU00290,20,Male,Region VI,Yes,Public,BS Architecture,4,87.55,379139,4,College,No,No,No,3,2,No,95.7,91,91,No
+STU00291,23,Female,Region V,No,Public,BS Education,2,88.58,160229,1,High School,No,No,No,5,3,No,93.13,93,89,Yes
+STU00292,21,Female,Region IV-B,No,Private,BS Agriculture,4,77.16,238845,5,Elementary,No,No,No,1,2,Yes,85.47,89,80,No
+STU00293,22,Female,Region XIII,No,Private,BS Accountancy,4,83.16,322004,4,Elementary,No,No,No,5,3,Yes,91.54,98,90,No
+STU00294,22,Male,CAR,Yes,Private,BS Nursing,3,95.15,566657,0,Graduate,No,No,Yes,4,1,Yes,85.9,97,95,No
+STU00295,19,Male,Region XI,Yes,Public,BS Engineering,1,87.2,480600,5,Graduate,No,No,No,1,1,No,94.21,92,87,No
+STU00296,19,Female,Region IV-A,Yes,Public,BS Agriculture,1,75.58,469389,0,College,No,No,Yes,1,2,No,97.75,98,90,No
+STU00297,23,Female,NCR,Yes,Private,BS Education,3,84.1,202021,5,Graduate,No,No,No,8,3,No,95.24,98,100,No
+STU00298,21,Female,BARMM,Yes,Private,BS Mathematics,3,89.16,196829,2,High School,No,No,No,8,0,No,87.49,93,100,No
+STU00299,21,Male,Region VII,No,Public,BS Engineering,1,86.62,296128,1,Elementary,No,No,No,2,1,No,99.94,95,91,No
+STU00300,20,Male,Region I,No,Private,BS Education,2,87.46,577946,3,High School,No,No,No,2,2,No,96.84,97,86,No
+STU00301,21,Male,Region VIII,Yes,Public,BS Psychology,1,92.96,238790,4,Elementary,No,No,No,2,2,Yes,99.33,93,92,Yes
+STU00302,19,Male,BARMM,No,Public,BS Business Administration,1,88.07,357189,3,High School,No,No,No,3,1,No,87.97,86,86,No
+STU00303,17,Female,Region I,Yes,Public,BS Agriculture,1,86.15,90544,1,High School,No,Yes,No,3,3,No,86.19,91,100,Yes
+STU00304,23,Female,Region VI,No,Private,BS Psychology,4,86.19,131917,2,Graduate,No,No,No,3,1,No,94.47,82,81,No
+STU00305,23,Female,Region XII,No,Private,BS Nursing,1,95.17,649988,0,High School,No,No,No,8,3,Yes,96.82,91,90,No
+STU00306,23,Female,BARMM,Yes,Private,BS Engineering,1,83.1,605815,0,College,No,No,No,2,2,No,85.29,88,80,No
+STU00307,19,Female,Region III,Yes,Private,BS Agriculture,4,95.17,337816,2,Elementary,No,No,No,3,2,No,85.64,98,97,Yes
+STU00308,20,Female,Region XII,Yes,Public,BS Education,1,81.15,497526,2,Graduate,No,No,No,1,3,No,93.95,86,94,No
+STU00309,24,Male,NCR,No,Public,BS Architecture,3,91.25,399207,4,High School,No,No,No,5,3,No,95.47,97,91,No
+STU00310,22,Male,NCR,No,Public,BS Engineering,2,82.96,613822,0,College,No,No,No,1,2,Yes,93.56,88,81,No
+STU00311,23,Male,Region I,No,Public,BS Accountancy,4,94.85,625252,1,Graduate,No,No,Yes,3,2,No,87.06,95,99,No
+STU00312,18,Male,Region XII,Yes,Private,BS Engineering,3,77.9,130321,3,College,No,No,Yes,1,2,Yes,98.7,97,100,Yes
+STU00313,21,Female,Region IV-B,Yes,Private,BS Architecture,2,86.5,555038,0,College,No,No,Yes,6,2,Yes,85.57,82,82,No
+STU00314,21,Female,Region IX,Yes,Private,BS Information Technology,3,95.98,76919,5,High School,No,No,No,2,3,No,98.72,81,96,Yes
+STU00315,19,Male,Region II,Yes,Private,BS Business Administration,1,80.91,155053,0,High School,No,No,No,1,2,No,89.49,87,84,No
+STU00316,17,Female,Region II,Yes,Private,BS Information Technology,2,92.93,351558,3,Elementary,No,No,No,7,3,No,93.56,98,84,No
+STU00317,23,Female,Region VIII,No,Public,BS Education,3,82.74,518355,1,High School,No,No,No,5,0,No,86.21,92,80,No
+STU00318,24,Female,Region VII,Yes,Private,BS Psychology,1,88.85,618273,0,High School,No,No,No,3,0,No,89.38,80,88,No
+STU00319,22,Male,Region III,No,Public,BS Social Work,2,91.84,280809,0,High School,No,Yes,Yes,2,0,No,98.05,97,98,Yes
+STU00320,18,Female,Region XIII,No,Public,BS Psychology,3,87.07,279054,3,Graduate,Yes,No,No,4,0,Yes,94.65,97,87,Yes
+STU00321,23,Male,Region VII,No,Public,BS Business Administration,3,86.4,497384,0,Elementary,No,No,Yes,7,0,No,92.3,86,91,No
+STU00322,17,Male,Region III,Yes,Private,BS Biology,2,90.57,191186,5,College,No,No,No,5,1,Yes,85.66,99,84,No
+STU00323,21,Male,Region VI,Yes,Public,BS Business Administration,3,85.74,450985,4,College,No,No,No,5,0,No,88.28,82,100,No
+STU00324,22,Male,Region IV-A,Yes,Private,BS Agriculture,2,94.63,526410,0,Graduate,No,No,No,1,1,Yes,99.65,97,80,No
+STU00325,22,Male,Region XII,Yes,Private,BS Mathematics,4,90.57,476255,5,Elementary,No,Yes,No,7,1,No,85.71,99,89,No
+STU00326,21,Female,BARMM,Yes,Private,BS Agriculture,2,82.74,348133,0,College,No,No,No,3,3,No,92.1,100,96,No
+STU00327,17,Female,Region IV-A,Yes,Public,BS Education,4,87.38,270550,1,College,No,No,No,4,2,No,87.87,92,94,Yes
+STU00328,21,Female,Region XII,Yes,Public,BS Architecture,1,86.57,222985,3,College,No,No,Yes,6,1,No,91.76,96,94,Yes
+STU00329,18,Male,Region VI,No,Private,BS Business Administration,2,77.08,642520,5,College,No,No,No,6,0,No,98.11,83,85,No
+STU00330,19,Male,Region I,No,Private,BS Architecture,4,84.85,589405,2,College,No,No,No,7,1,No,87.1,98,93,No
+STU00331,23,Male,Region IV-A,Yes,Private,BS Social Work,3,81.13,57775,0,Elementary,No,No,No,4,0,Yes,91.03,83,84,No
+STU00332,18,Female,Region XIII,Yes,Private,BS Mathematics,1,89.36,427874,5,High School,No,No,No,7,1,No,89.98,91,84,No
+STU00333,22,Female,BARMM,No,Public,BS Architecture,1,96.71,164356,5,College,No,No,No,7,0,Yes,87.64,99,88,Yes
+STU00334,17,Female,Region IX,Yes,Public,BS Agriculture,1,87.99,225119,1,Elementary,No,No,No,7,0,No,95.25,89,100,Yes
+STU00335,23,Female,Region IV-A,No,Private,BS Agriculture,2,88.55,254005,0,Elementary,No,No,No,8,0,No,85.01,92,87,No
+STU00336,24,Male,Region IV-A,No,Private,BS Information Technology,1,93.81,600406,0,Elementary,No,No,No,3,0,No,87.95,89,95,No
+STU00337,19,Male,Region VIII,Yes,Private,BS Psychology,3,92.22,143517,2,High School,No,No,No,4,0,No,98.35,88,86,No
+STU00338,20,Male,Region XIII,No,Public,BS Education,1,77.31,553550,5,College,No,No,Yes,8,3,No,99.7,81,84,No
+STU00339,24,Female,Region XII,Yes,Public,BS Computer Science,3,87.32,341271,0,College,No,No,No,1,3,No,88.56,85,100,Yes
+STU00340,18,Male,Region I,Yes,Private,BS Biology,3,81.18,116687,0,High School,No,No,No,6,2,No,97.75,83,92,No
+STU00341,22,Male,CAR,No,Private,BS Social Work,1,75.71,510694,4,Elementary,No,No,Yes,8,0,No,92.86,91,93,No
+STU00342,19,Male,Region III,Yes,Private,BS Agriculture,4,90.62,130818,3,Elementary,No,No,No,4,2,No,85.78,94,94,Yes
+STU00343,21,Male,Region VI,Yes,Public,BS Architecture,3,92.96,294256,4,Graduate,No,No,No,6,0,No,85.32,96,93,No
+STU00344,22,Male,Region II,Yes,Private,BS Business Administration,1,86.5,205433,5,Elementary,No,No,No,3,3,No,90.72,91,95,No
+STU00345,20,Female,Region II,Yes,Public,BS Psychology,2,79.86,351399,5,Graduate,Yes,No,No,1,2,Yes,92.29,87,94,No
+STU00346,17,Male,Region III,No,Public,BS Mathematics,1,94.52,385144,4,High School,No,No,No,4,1,No,96.91,99,93,Yes
+STU00347,18,Male,Region IV-B,Yes,Public,BS Mathematics,4,81.41,439383,4,High School,No,No,No,3,2,No,90.41,81,81,No
+STU00348,20,Male,Region III,Yes,Private,BS Biology,1,94.35,631012,1,Graduate,No,Yes,No,7,0,Yes,99.72,82,93,No
+STU00349,17,Female,Region IV-B,No,Public,BS Education,2,76.16,266513,2,Graduate,No,No,No,2,0,No,95.04,100,97,No
+STU00350,19,Female,Region IV-B,No,Private,BS Architecture,1,80.01,592994,0,College,No,No,No,8,1,No,91.44,86,85,No
+STU00351,19,Female,Region IV-B,Yes,Public,BS Biology,2,90.45,169613,2,Elementary,No,No,No,5,2,No,89.64,81,95,No
+STU00352,22,Female,Region XI,Yes,Private,BS Information Technology,1,83.62,457704,0,Graduate,No,No,No,5,0,No,98.88,80,99,No
+STU00353,18,Female,Region XI,Yes,Public,BS Computer Science,1,83.78,69656,0,Graduate,No,No,No,2,3,No,90.59,96,81,No
+STU00354,21,Male,Region VIII,Yes,Private,BS Social Work,3,92.8,591459,3,College,No,No,No,4,0,No,97.48,95,100,No
+STU00355,18,Male,Region VII,No,Private,BS Psychology,2,96.14,237973,5,High School,No,No,No,7,2,Yes,92.49,80,85,No
+STU00356,22,Female,Region V,Yes,Private,BS Engineering,1,79.95,600064,3,College,No,No,No,7,1,Yes,99.81,94,80,No
+STU00357,18,Male,Region V,Yes,Public,BS Information Technology,3,96.07,350178,1,Graduate,No,No,No,2,3,Yes,94.15,90,98,Yes
+STU00358,18,Female,Region I,Yes,Private,BS Accountancy,2,90.11,453319,0,Graduate,No,Yes,No,5,2,No,88.13,88,88,No
+STU00359,17,Male,Region XIII,Yes,Private,BS Information Technology,1,77.97,291495,3,Graduate,No,Yes,No,2,1,No,90.48,92,88,No
+STU00360,21,Female,Region III,Yes,Private,BS Architecture,2,92.08,401910,2,College,No,No,No,5,0,No,96.2,100,89,No
+STU00361,17,Male,Region XII,Yes,Private,BS Business Administration,1,77.64,208130,0,High School,No,No,No,5,2,No,98.99,93,83,No
+STU00362,21,Male,Region VI,Yes,Private,BS Accountancy,1,92.01,300637,0,College,No,No,No,6,3,Yes,90.78,95,81,No
+STU00363,19,Male,Region VII,No,Private,BS Computer Science,4,90.72,270003,0,College,No,No,No,3,1,No,93.54,83,83,No
+STU00364,23,Male,Region III,Yes,Private,BS Biology,3,87.6,305600,5,Elementary,No,No,No,4,1,No,96.09,99,90,No
+STU00365,18,Female,Region IV-A,Yes,Public,BS Psychology,4,85.46,106593,0,Graduate,No,No,No,8,1,Yes,98.4,95,84,No
+STU00366,23,Male,Region II,Yes,Public,BS Psychology,1,82.05,579958,4,Elementary,No,No,No,2,3,Yes,86.94,93,81,No
+STU00367,18,Male,Region VII,Yes,Private,BS Accountancy,2,87.37,452206,5,Graduate,No,No,No,6,1,No,96.96,96,82,No
+STU00368,23,Male,Region IV-A,Yes,Public,BS Social Work,4,86,53637,3,College,No,Yes,No,2,0,No,92.37,97,100,Yes
+STU00369,20,Female,Region XIII,No,Private,BS Architecture,4,93.98,545822,3,High School,No,No,No,7,0,No,98.24,88,90,No
+STU00370,19,Female,Region VII,Yes,Private,BS Accountancy,1,87.36,525284,4,Elementary,No,No,No,6,2,No,93.17,85,86,No
+STU00371,18,Male,BARMM,No,Private,BS Nursing,4,86.86,396370,2,Graduate,No,No,No,1,3,Yes,98.78,93,89,No
+STU00372,19,Male,Region IV-A,Yes,Private,BS Engineering,3,92.78,226763,4,Graduate,No,No,Yes,4,1,No,98.11,85,86,Yes
+STU00373,22,Male,Region III,No,Private,BS Computer Science,3,77.63,516380,5,Graduate,No,No,No,6,1,No,88.68,83,94,No
+STU00374,21,Male,Region VI,No,Private,BS Architecture,2,94.41,77351,0,High School,No,No,No,5,0,Yes,86.99,94,81,No
+STU00375,23,Female,Region V,Yes,Public,BS Mathematics,2,95.31,543992,1,High School,No,No,No,3,2,No,91.19,82,92,No
+STU00376,19,Male,Region VIII,Yes,Public,BS Psychology,1,78.8,117158,0,Elementary,No,No,No,8,0,No,86.02,94,80,No
+STU00377,18,Male,Region IX,No,Public,BS Mathematics,3,93.57,376129,3,College,No,No,No,2,1,No,91.41,80,96,No
+STU00378,18,Female,Region X,No,Public,BS Architecture,3,93.8,346745,2,Graduate,No,No,Yes,7,1,No,90.03,95,94,Yes
+STU00379,23,Male,Region X,Yes,Public,BS Education,2,90.67,114105,5,Elementary,No,No,No,6,3,No,98.07,86,96,Yes
+STU00380,21,Female,Region V,No,Private,BS Information Technology,2,90.11,315878,4,High School,No,No,No,8,3,No,97.49,80,80,No
+STU00381,18,Female,Region XII,Yes,Public,BS Information Technology,3,97.8,436063,4,Elementary,No,No,No,7,2,No,92.78,82,83,Yes
+STU00382,22,Male,Region II,Yes,Private,BS Information Technology,4,78.74,458833,3,College,No,No,No,1,1,No,90.24,90,99,No
+STU00383,19,Female,Region XI,No,Public,BS Nursing,2,90.08,304635,3,College,No,No,No,3,1,No,99.79,85,83,No
+STU00384,17,Female,Region I,Yes,Private,BS Education,3,96.88,303599,3,Elementary,No,No,No,8,3,No,93.28,85,93,Yes
+STU00385,17,Female,Region XIII,No,Private,BS Psychology,1,80,524290,2,Elementary,No,Yes,No,6,0,No,89.39,97,97,No
+STU00386,24,Male,Region III,Yes,Private,BS Psychology,3,97.72,260932,0,Graduate,No,No,No,1,0,Yes,94.9,88,86,No
+STU00387,20,Female,Region III,Yes,Public,BS Computer Science,4,76.81,519255,3,Graduate,No,Yes,No,2,2,No,91.26,97,94,No
+STU00388,24,Male,Region XII,No,Public,BS Computer Science,1,86.24,67788,4,High School,Yes,No,No,8,3,Yes,95.39,100,83,Yes
+STU00389,24,Male,Region III,No,Public,BS Biology,2,86.82,484389,4,College,No,No,No,2,2,No,88.03,97,88,No
+STU00390,22,Male,Region XI,Yes,Private,BS Education,3,77.43,163551,4,Elementary,No,No,No,8,2,Yes,92.87,81,95,No
+STU00391,20,Female,Region I,Yes,Public,BS Engineering,1,86.46,485631,0,Elementary,Yes,No,No,5,1,No,91.41,94,88,No
+STU00392,17,Female,Region X,No,Public,BS Psychology,3,85.04,51327,1,College,No,No,No,3,0,No,94.09,97,89,No
+STU00393,19,Female,Region III,Yes,Public,BS Agriculture,3,77.74,437192,3,College,No,Yes,No,4,1,No,93.57,91,94,No
+STU00394,22,Female,Region II,No,Private,BS Psychology,1,79.18,617802,4,Graduate,No,No,No,8,0,No,96.73,99,87,No
+STU00395,23,Male,Region VIII,Yes,Private,BS Social Work,3,96.7,367921,0,Graduate,Yes,No,No,6,0,No,97.25,93,94,Yes
+STU00396,24,Male,BARMM,Yes,Public,BS Psychology,2,91.16,335158,2,High School,No,No,Yes,2,2,Yes,90.74,86,84,Yes
+STU00397,24,Female,Region V,No,Public,BS Engineering,3,78.82,575251,4,College,No,No,No,5,1,Yes,86.39,87,95,No
+STU00398,20,Male,NCR,No,Private,BS Mathematics,1,79.99,97974,0,Graduate,No,No,No,8,0,Yes,89.73,89,80,No
+STU00399,23,Female,Region XIII,No,Private,BS Architecture,4,94.12,151199,0,Graduate,No,No,Yes,6,1,No,91.81,95,87,Yes
+STU00400,23,Male,Region X,Yes,Private,BS Social Work,4,96.85,177495,5,High School,No,No,No,6,2,Yes,90.12,89,93,No
+STU00401,18,Female,Region I,No,Private,BS Education,4,77.72,212982,0,College,Yes,No,No,3,3,No,95.5,86,92,No
+STU00402,18,Male,Region IX,Yes,Public,BS Social Work,3,77.08,591746,2,Graduate,No,No,No,2,3,Yes,92.81,89,97,No
+STU00403,22,Female,Region IX,Yes,Private,BS Nursing,3,80.88,171208,5,High School,No,No,No,1,3,No,85.2,98,95,No
+STU00404,22,Female,Region I,Yes,Public,BS Psychology,2,90.89,485330,4,Graduate,No,No,No,5,1,No,91.46,100,81,No
+STU00405,20,Male,Region VII,No,Private,BS Architecture,3,76.86,82418,5,College,No,No,No,5,0,No,88.34,91,84,No
+STU00406,21,Male,Region II,No,Private,BS Nursing,2,88.26,164655,5,Elementary,No,No,No,7,0,No,86.62,88,98,No
+STU00407,18,Female,Region VII,Yes,Public,BS Mathematics,1,84.03,543057,0,Graduate,No,No,No,5,1,No,91.06,90,100,No
+STU00408,22,Male,Region VII,Yes,Public,BS Architecture,1,76.42,237496,1,College,No,No,No,4,2,No,90.64,83,80,No
+STU00409,24,Male,Region XII,Yes,Public,BS Engineering,1,76.39,459703,5,Elementary,No,No,No,3,1,Yes,86.09,94,94,No
+STU00410,18,Female,Region V,No,Private,BS Psychology,1,85.44,110039,5,Graduate,No,No,No,5,0,No,85.39,87,88,No
+STU00411,19,Female,Region IV-B,Yes,Private,BS Nursing,1,93.48,280436,0,College,No,No,No,4,1,Yes,89.65,98,100,No
+STU00412,20,Female,Region IV-B,Yes,Public,BS Business Administration,3,85.27,499707,1,Graduate,No,No,No,5,3,No,97.82,82,93,No
+STU00413,21,Male,Region XII,No,Private,BS Nursing,2,93.14,245867,5,College,No,No,No,5,1,Yes,97.91,85,97,No
+STU00414,24,Female,Region I,Yes,Public,BS Education,2,79.29,53576,3,College,No,No,No,1,0,Yes,86.59,95,99,No
+STU00415,17,Female,Region VI,No,Private,BS Agriculture,3,87.29,513856,4,Elementary,No,No,No,5,1,Yes,94.98,98,97,No
+STU00416,19,Female,Region VII,No,Private,BS Psychology,1,97.72,120867,1,College,No,No,No,2,0,No,87.22,98,86,Yes
+STU00417,19,Male,Region XII,Yes,Private,BS Accountancy,3,87.96,370068,5,Elementary,No,No,No,6,2,No,92.01,94,81,No
+STU00418,23,Female,Region VI,No,Private,BS Nursing,2,91.38,432718,1,Elementary,No,No,No,7,0,No,93.71,87,96,No
+STU00419,21,Male,Region IV-A,Yes,Public,BS Mathematics,3,81.57,260158,0,High School,No,No,Yes,1,0,Yes,95.2,81,95,No
+STU00420,19,Male,Region X,No,Private,BS Social Work,4,80.71,277072,0,Graduate,No,No,No,8,1,No,92.31,95,90,No
+STU00421,17,Male,Region III,Yes,Private,BS Biology,4,97.17,533065,4,Elementary,No,No,Yes,8,2,Yes,87.78,89,100,No
+STU00422,22,Female,Region IX,Yes,Public,BS Biology,3,75.4,382506,1,Graduate,No,Yes,No,5,2,Yes,99.79,95,91,No
+STU00423,23,Female,Region IX,No,Private,BS Engineering,4,80.24,359667,5,College,No,No,No,7,0,Yes,96.95,88,80,No
+STU00424,19,Female,Region IV-B,No,Private,BS Mathematics,1,78.99,243015,5,Elementary,No,Yes,No,5,3,No,97.86,100,90,No
+STU00425,23,Male,Region X,Yes,Private,BS Computer Science,3,75.51,647610,5,Elementary,No,No,No,8,0,No,98.33,84,93,No
+STU00426,20,Male,Region I,Yes,Private,BS Agriculture,2,80.93,514465,5,Elementary,No,No,No,8,1,Yes,94.24,89,90,No
+STU00427,22,Male,Region III,Yes,Public,BS Computer Science,2,85.89,207430,3,College,No,No,No,3,2,No,97.72,85,86,Yes
+STU00428,23,Male,Region II,No,Private,BS Business Administration,3,79.08,185288,0,High School,No,No,No,6,2,Yes,94.54,100,92,No
+STU00429,19,Female,Region II,Yes,Public,BS Social Work,1,92.73,191237,4,High School,No,Yes,No,3,2,No,96.55,83,99,Yes
+STU00430,24,Female,Region X,Yes,Public,BS Architecture,4,82.6,518824,0,High School,No,No,Yes,4,1,Yes,96.83,81,81,No
+STU00431,19,Male,NCR,Yes,Private,BS Computer Science,3,92,528785,4,High School,No,No,No,6,1,Yes,95.24,98,80,No
+STU00432,22,Female,Region IX,Yes,Private,BS Education,2,96.38,428253,5,Graduate,No,No,Yes,1,1,Yes,97.83,97,84,Yes
+STU00433,17,Female,Region IX,No,Public,BS Mathematics,4,81.88,85626,4,Elementary,No,No,No,5,1,No,90.67,90,84,No
+STU00434,22,Male,Region XII,No,Private,BS Computer Science,2,92.04,97774,2,College,No,No,No,1,2,No,99.29,94,86,Yes
+STU00435,20,Male,Region VII,No,Public,BS Computer Science,1,91.77,225028,0,High School,No,No,No,4,2,No,88.92,93,81,Yes
+STU00436,24,Male,Region III,Yes,Public,BS Business Administration,1,79.38,555128,0,College,No,No,Yes,2,0,No,98.27,97,90,No
+STU00437,22,Male,Region III,No,Public,BS Agriculture,1,92.25,630546,0,Elementary,No,No,Yes,6,2,No,85.5,96,84,Yes
+STU00438,18,Female,Region III,Yes,Public,BS Psychology,4,82.24,426650,3,Graduate,No,No,No,1,1,No,90.82,97,85,No
+STU00439,24,Male,Region II,Yes,Private,BS Engineering,2,93.85,624749,3,Graduate,No,No,Yes,3,0,No,87.93,83,82,No
+STU00440,23,Female,Region IX,Yes,Public,BS Engineering,1,97.78,328627,5,Graduate,No,No,No,2,2,Yes,99.83,99,97,Yes
+STU00441,22,Female,Region II,Yes,Private,BS Computer Science,1,94.18,398793,0,College,No,No,Yes,8,2,No,85.99,83,98,Yes
+STU00442,22,Female,Region VI,No,Public,BS Mathematics,2,85.22,76663,0,Elementary,No,No,No,8,3,No,98.89,98,86,Yes
+STU00443,21,Female,BARMM,Yes,Private,BS Business Administration,1,82.06,535532,0,High School,No,No,No,4,0,No,96.93,83,81,No
+STU00444,21,Male,BARMM,No,Public,BS Social Work,3,87.17,72513,4,College,No,No,No,6,0,No,99.45,96,81,No
+STU00445,19,Female,Region IX,Yes,Private,BS Agriculture,4,88.9,547291,5,College,No,No,No,4,2,Yes,99.22,99,90,No
+STU00446,18,Male,Region X,Yes,Public,BS Mathematics,3,84.46,182106,4,College,No,No,No,3,3,No,87.88,81,85,No
+STU00447,19,Male,Region XI,Yes,Public,BS Agriculture,2,90.27,541204,3,Elementary,No,No,No,7,2,No,99.79,86,94,No
+STU00448,23,Male,Region VI,Yes,Public,BS Business Administration,3,76.3,383973,5,High School,No,No,No,5,2,No,87.21,94,98,No
+STU00449,20,Female,Region IV-A,Yes,Private,BS Information Technology,4,83.78,205791,0,Elementary,No,No,No,5,1,No,87.51,80,90,No
+STU00450,18,Male,Region I,Yes,Public,BS Social Work,4,93.01,116103,2,High School,No,No,No,5,3,No,95.46,95,89,Yes
+STU00451,24,Female,Region IV-B,No,Private,BS Engineering,3,80.92,617405,5,High School,No,No,No,6,0,No,91.27,83,99,No
+STU00452,18,Female,Region IV-A,Yes,Public,BS Biology,1,75.04,267013,2,College,No,No,No,7,0,Yes,94.61,94,89,No
+STU00453,17,Female,BARMM,Yes,Public,BS Nursing,1,91.56,421444,0,College,No,No,Yes,7,1,Yes,98.45,85,97,No
+STU00454,19,Female,Region IX,Yes,Private,BS Agriculture,3,88.8,578190,3,High School,No,No,No,8,3,Yes,92.69,99,98,No
+STU00455,18,Male,Region III,No,Private,BS Psychology,2,76.39,581071,0,College,No,No,No,1,2,No,93.24,86,84,No
+STU00456,19,Male,BARMM,Yes,Public,BS Biology,1,93.81,378633,5,Elementary,No,No,No,2,1,Yes,98.79,98,88,No
+STU00457,20,Female,Region IV-A,Yes,Private,BS Social Work,2,88.6,296718,2,College,No,No,No,7,0,No,98.8,93,100,No
+STU00458,19,Female,Region XII,Yes,Private,BS Information Technology,2,82.86,256484,3,College,No,No,No,4,2,No,85.35,82,99,No
+STU00459,23,Male,Region IX,No,Private,BS Computer Science,4,97.7,306614,1,High School,Yes,No,No,1,0,No,88,84,97,Yes
+STU00460,22,Male,Region X,No,Public,BS Social Work,4,90.16,547431,1,High School,No,No,No,4,3,No,89.57,86,92,No
+STU00461,22,Male,BARMM,Yes,Private,BS Biology,1,89.9,304680,2,Graduate,No,No,No,5,0,No,88.58,91,81,No
+STU00462,21,Female,Region XIII,No,Private,BS Biology,2,83.09,422024,3,College,No,No,No,8,0,Yes,97.3,89,93,No
+STU00463,17,Male,Region VIII,No,Public,BS Agriculture,1,84.95,475351,3,College,No,No,No,3,1,Yes,97.39,82,100,No
+STU00464,19,Female,Region II,No,Public,BS Social Work,4,76.87,629941,0,College,No,No,No,6,0,No,94.18,83,94,No
+STU00465,20,Male,Region XIII,Yes,Private,BS Education,3,75.45,239507,0,College,No,No,No,4,3,No,89.23,89,92,No
+STU00466,17,Male,Region VI,Yes,Private,BS Information Technology,1,95.78,623581,5,Graduate,No,No,Yes,5,3,No,85.19,93,91,Yes
+STU00467,23,Male,Region IV-A,Yes,Public,BS Engineering,4,97.12,165387,3,High School,No,No,No,6,2,No,86.79,100,92,Yes
+STU00468,23,Male,Region IV-B,Yes,Private,BS Accountancy,1,83.32,114748,5,Elementary,No,Yes,No,1,1,No,92.22,98,95,Yes
+STU00469,23,Female,Region II,Yes,Private,BS Information Technology,2,76.51,572050,3,College,No,No,No,2,3,No,98.56,99,93,No
+STU00470,18,Male,Region I,No,Private,BS Architecture,1,92.87,530414,4,Graduate,No,No,No,8,2,Yes,98.91,95,100,No
+STU00471,19,Female,BARMM,No,Public,BS Nursing,1,75.23,595692,2,Elementary,No,No,Yes,4,3,No,98.98,93,83,No
+STU00472,21,Male,Region XI,No,Public,BS Mathematics,1,87.78,549949,3,High School,Yes,No,No,1,1,No,85.58,93,80,No
+STU00473,19,Male,Region XI,Yes,Private,BS Engineering,2,95.07,480525,0,Graduate,Yes,No,No,4,1,No,96.01,93,95,Yes
+STU00474,18,Female,Region III,Yes,Public,BS Mathematics,4,97.99,388689,2,Graduate,No,No,No,8,1,Yes,86.16,89,93,Yes
+STU00475,17,Male,Region II,Yes,Private,BS Computer Science,2,96.61,133013,5,Graduate,Yes,No,No,4,3,No,88.37,88,98,Yes
+STU00476,18,Female,Region III,Yes,Private,BS Information Technology,2,87.76,620492,5,Graduate,No,No,No,7,0,No,88.06,91,80,No
+STU00477,18,Male,Region VIII,Yes,Private,BS Biology,4,87.92,516871,5,College,No,No,No,7,2,Yes,88.44,95,87,No
+STU00478,17,Male,Region IV-B,No,Private,BS Social Work,2,93.93,418135,0,Graduate,No,No,No,1,3,No,86.37,80,99,No
+STU00479,18,Male,Region I,No,Public,BS Nursing,2,89.9,170346,2,Elementary,No,No,No,1,1,No,93.54,94,95,No
+STU00480,21,Male,Region IX,No,Private,BS Computer Science,4,75.48,396778,4,High School,No,No,No,3,2,Yes,88.18,96,99,No
+STU00481,18,Male,Region V,Yes,Public,BS Nursing,2,80.11,459266,0,Graduate,No,Yes,Yes,8,3,No,92.93,82,96,No
+STU00482,18,Female,Region II,No,Private,BS Engineering,4,81.78,413513,4,High School,No,No,No,7,2,No,92.78,91,87,No
+STU00483,23,Female,NCR,No,Private,BS Social Work,3,91.27,72418,2,College,No,No,No,1,1,No,95.81,82,100,No
+STU00484,23,Male,Region IX,Yes,Private,BS Agriculture,4,81.97,78326,1,High School,No,No,No,6,2,No,95.62,95,89,No
+STU00485,23,Male,Region VIII,Yes,Private,BS Psychology,4,97.8,135410,3,Graduate,No,No,No,6,1,No,96.63,89,90,Yes
+STU00486,18,Male,Region III,Yes,Private,BS Business Administration,3,96.33,475636,1,Graduate,No,No,No,6,1,No,98.46,90,99,No
+STU00487,22,Male,Region IV-B,Yes,Private,BS Education,1,92.79,333364,0,High School,No,No,No,4,3,No,97.01,80,86,No
+STU00488,22,Male,Region XIII,Yes,Private,BS Biology,1,76.01,421979,1,Elementary,No,No,Yes,7,2,No,87.14,90,91,No
+STU00489,20,Female,Region II,Yes,Private,BS Computer Science,4,97.47,621737,0,College,No,No,No,7,3,Yes,91.8,88,98,No
+STU00490,21,Male,Region VII,Yes,Public,BS Engineering,4,75.11,485349,2,Elementary,No,No,No,7,3,Yes,97.49,100,89,No
+STU00491,18,Male,Region V,No,Public,BS Nursing,2,80.83,97177,5,Elementary,No,No,No,2,1,Yes,92.18,83,89,No
+STU00492,23,Female,Region I,Yes,Public,BS Biology,3,87.16,255261,2,High School,No,No,No,3,1,No,86.66,94,86,No
+STU00493,22,Female,CAR,Yes,Private,BS Computer Science,3,76.86,242256,5,Graduate,No,No,No,7,0,No,97.65,82,90,No
+STU00494,22,Female,Region VII,No,Public,BS Nursing,3,83.23,271062,0,Graduate,No,No,No,8,2,No,94.28,84,99,No
+STU00495,19,Male,Region V,Yes,Private,BS Agriculture,4,85.87,90292,1,Graduate,No,No,No,7,1,No,97.11,97,83,Yes
+STU00496,17,Female,Region XI,Yes,Public,BS Mathematics,1,97.88,647416,3,Graduate,No,No,No,7,3,No,98.06,97,85,No
+STU00497,17,Male,Region VII,Yes,Private,BS Psychology,3,91.83,438199,3,Graduate,No,No,No,8,3,Yes,85.84,92,96,No
+STU00498,17,Male,CAR,No,Private,BS Agriculture,3,97.46,463906,0,Graduate,No,No,No,6,2,No,98.2,85,80,No
+STU00499,19,Female,Region I,No,Private,BS Nursing,1,90.7,113294,0,High School,No,No,No,4,3,No,96.72,80,84,No
+STU00500,21,Male,Region IV-A,No,Private,BS Architecture,2,92.76,123592,3,High School,No,No,No,1,0,No,87.34,82,85,No
+STU00501,19,Female,BARMM,Yes,Public,BS Business Administration,1,96.55,280048,3,Graduate,No,No,No,7,3,No,88.52,87,88,No
+STU00502,17,Male,Region XIII,No,Private,BS Mathematics,4,92.9,450857,1,Graduate,No,No,No,1,3,No,99.38,97,86,No
+STU00503,21,Male,Region X,No,Private,BS Business Administration,3,92.9,437939,5,High School,No,No,No,5,2,No,98.48,93,94,No
+STU00504,23,Female,Region III,No,Private,BS Agriculture,3,76.41,132805,3,College,No,No,No,8,1,No,88.07,94,92,No
+STU00505,23,Female,Region XI,No,Private,BS Social Work,1,77.71,214308,2,Elementary,No,No,No,8,2,No,90.15,90,98,No
+STU00506,18,Male,Region V,Yes,Private,BS Computer Science,2,79.58,178749,0,High School,No,No,No,1,3,No,98.33,80,91,No
+STU00507,17,Female,Region X,Yes,Public,BS Information Technology,3,94.62,596678,2,Elementary,No,No,No,1,2,No,87.38,81,81,No
+STU00508,22,Male,Region VIII,Yes,Private,BS Information Technology,1,86.62,66686,3,High School,No,No,No,1,1,No,97.12,83,98,Yes
+STU00509,19,Female,Region XIII,Yes,Private,BS Psychology,4,91.55,104890,5,Graduate,No,No,No,5,0,No,98.79,86,91,No
+STU00510,18,Male,Region I,Yes,Public,BS Agriculture,1,78.92,342277,4,High School,No,No,No,1,0,No,91.57,86,90,No
+STU00511,18,Female,Region IX,Yes,Public,BS Social Work,3,77.69,191994,2,Elementary,Yes,No,No,3,1,Yes,87.4,87,95,No
+STU00512,22,Male,Region IX,Yes,Private,BS Psychology,4,85.37,293599,2,Elementary,No,No,No,6,1,Yes,96.81,88,94,No
+STU00513,20,Male,Region XIII,No,Public,BS Psychology,2,94.49,129307,4,High School,No,No,No,7,2,Yes,86.92,98,88,Yes
+STU00514,21,Female,CAR,Yes,Public,BS Architecture,4,96.62,351905,3,Graduate,No,No,No,5,2,No,99.49,93,98,No
+STU00515,23,Male,Region XI,No,Public,BS Biology,2,87.68,615754,0,Graduate,No,No,No,3,3,No,87.45,93,80,No
+STU00516,18,Female,NCR,Yes,Private,BS Business Administration,2,81.07,644103,2,College,No,No,No,7,3,Yes,91.94,89,82,No
+STU00517,19,Male,Region VII,Yes,Public,BS Mathematics,2,88.46,376083,5,High School,No,No,No,7,2,No,85.18,80,82,No
+STU00518,24,Male,Region II,No,Public,BS Social Work,3,92.6,364518,1,Graduate,No,No,No,6,3,No,88.61,99,87,No
+STU00519,22,Female,Region III,Yes,Private,BS Accountancy,2,89.25,321563,4,Graduate,No,No,No,6,3,No,92.92,83,99,No
+STU00520,22,Female,CAR,No,Public,BS Business Administration,3,75.99,584274,4,College,No,Yes,No,2,2,No,99.59,87,95,No
+STU00521,20,Male,Region IX,No,Private,BS Nursing,3,94.58,412348,4,High School,No,No,No,6,2,No,90.39,92,92,No
+STU00522,22,Male,Region IV-B,Yes,Private,BS Business Administration,3,77.19,401308,3,High School,No,No,No,5,2,No,85.7,81,98,No
+STU00523,24,Female,Region X,Yes,Public,BS Architecture,1,82.32,550155,4,Graduate,No,Yes,Yes,8,2,No,99.09,100,81,No
+STU00524,24,Female,Region XII,Yes,Public,BS Engineering,4,94.51,510454,0,College,No,No,No,8,2,No,90.53,99,98,No
+STU00525,24,Female,Region XI,Yes,Public,BS Computer Science,1,82.72,117135,2,Elementary,No,No,Yes,2,0,No,85.79,83,86,Yes
+STU00526,21,Male,Region X,No,Private,BS Architecture,4,75.99,395995,2,Elementary,No,No,No,8,0,No,95.89,85,96,No
+STU00527,22,Female,Region XIII,Yes,Public,BS Nursing,1,86.32,370641,0,College,No,No,No,8,3,Yes,86.98,83,85,No
+STU00528,22,Female,Region XIII,No,Public,BS Computer Science,3,77.92,52057,0,College,No,No,No,1,3,No,96.78,87,99,No
+STU00529,21,Female,Region X,No,Private,BS Nursing,1,80.33,452587,5,High School,No,No,No,1,2,No,99.58,95,84,No
+STU00530,21,Female,Region XI,No,Public,BS Education,2,75.64,399921,2,High School,No,No,Yes,1,2,No,96.27,82,91,No
+STU00531,18,Male,Region VII,Yes,Private,BS Architecture,1,87.71,225878,1,Elementary,No,No,No,3,3,Yes,99.19,88,85,No
+STU00532,21,Female,Region IV-B,Yes,Public,BS Agriculture,1,85.98,126088,0,College,No,No,No,2,0,Yes,89.14,96,91,Yes
+STU00533,20,Male,NCR,Yes,Public,BS Nursing,1,79.62,412195,0,Elementary,No,No,No,2,1,Yes,92.97,96,94,No
+STU00534,22,Female,CAR,No,Public,BS Business Administration,1,89.64,330138,2,College,No,No,No,2,2,No,90.08,83,92,No
+STU00535,24,Female,Region VI,Yes,Private,BS Architecture,2,75.25,283177,5,Elementary,No,No,No,1,1,No,89.24,92,95,No
+STU00536,23,Female,Region VI,Yes,Private,BS Nursing,1,88.32,385644,0,Elementary,No,No,No,6,1,Yes,94.7,81,87,No
+STU00537,23,Male,Region VIII,Yes,Public,BS Information Technology,4,83.93,319485,0,High School,No,No,Yes,6,1,No,91.46,88,97,Yes
+STU00538,19,Male,Region I,No,Public,BS Nursing,3,77.42,365517,0,Elementary,No,No,No,1,1,No,86.69,97,86,No
+STU00539,17,Male,BARMM,Yes,Public,BS Agriculture,2,83.05,163281,0,Elementary,No,No,No,5,1,Yes,86.41,92,92,No
+STU00540,24,Male,Region IX,Yes,Public,BS Psychology,1,94.29,478178,2,College,No,No,No,4,1,No,95.95,85,87,No
+STU00541,24,Male,Region XII,No,Public,BS Nursing,1,89.62,408796,1,College,No,No,No,1,2,Yes,85.18,91,88,No
+STU00542,23,Female,Region XI,Yes,Private,BS Social Work,3,75.85,426274,1,Graduate,No,No,No,7,1,No,92.75,81,87,No
+STU00543,20,Male,Region II,No,Private,BS Accountancy,1,84.94,70451,5,Elementary,Yes,No,No,7,3,No,87.18,100,80,Yes
+STU00544,21,Male,Region V,No,Public,BS Engineering,2,81.94,208196,0,Graduate,No,No,No,3,2,No,98.14,92,95,No
+STU00545,24,Female,Region II,No,Private,BS Social Work,3,76.66,461230,1,College,Yes,No,No,5,0,No,93.84,84,90,No
+STU00546,20,Male,Region IV-B,Yes,Public,BS Agriculture,1,83.2,136359,5,Graduate,No,No,Yes,8,3,No,89.41,91,97,Yes
+STU00547,21,Male,Region III,No,Public,BS Information Technology,3,90.64,121007,5,College,No,No,No,7,3,No,97.38,85,97,Yes
+STU00548,22,Female,CAR,No,Private,BS Mathematics,2,89.45,178693,5,College,No,No,No,5,2,No,93.34,84,96,No
+STU00549,17,Female,Region VI,Yes,Private,BS Engineering,2,81.68,166871,5,College,No,No,No,7,0,No,96.75,92,96,No
+STU00550,20,Female,Region VIII,No,Private,BS Mathematics,3,97,234360,4,High School,No,Yes,No,6,2,No,89.96,92,87,Yes
+STU00551,19,Female,Region IV-A,Yes,Public,BS Architecture,2,94.08,390977,0,Elementary,No,No,No,2,2,Yes,90.64,89,97,No
+STU00552,22,Male,Region VI,No,Private,BS Education,3,97.24,443369,0,High School,No,No,Yes,4,3,Yes,95.51,93,81,Yes
+STU00553,20,Female,Region III,No,Private,BS Education,2,94.01,305534,5,College,No,No,Yes,5,3,No,96.75,99,96,Yes
+STU00554,23,Female,Region XII,No,Private,BS Social Work,4,93.24,96727,4,Graduate,Yes,No,No,3,1,No,98.49,98,80,Yes
+STU00555,17,Female,Region I,Yes,Public,BS Engineering,4,75.64,512287,2,College,No,No,No,8,1,No,90.67,100,92,No
+STU00556,18,Female,Region XIII,No,Public,BS Education,2,77.46,610002,0,Graduate,No,No,No,4,3,No,94.01,80,84,No
+STU00557,17,Female,Region I,Yes,Public,BS Mathematics,1,97.92,479083,2,Graduate,No,No,No,6,3,Yes,86.49,97,92,No
+STU00558,21,Female,Region XII,Yes,Private,BS Mathematics,3,87.68,502069,4,College,No,No,No,6,3,No,97.17,93,91,No
+STU00559,20,Male,Region IV-B,Yes,Public,BS Agriculture,4,75.55,323048,3,Elementary,No,No,No,4,0,No,88.27,85,98,No
+STU00560,18,Male,BARMM,Yes,Private,BS Mathematics,2,93.19,579640,3,Elementary,No,No,No,3,0,No,86.65,87,91,No
+STU00561,24,Female,Region XII,No,Private,BS Accountancy,1,81.97,301061,0,Graduate,No,No,No,8,0,No,91.52,93,93,No
+STU00562,19,Female,Region XIII,No,Private,BS Information Technology,3,96.4,499440,4,High School,No,No,No,2,2,Yes,98.38,90,98,No
+STU00563,18,Female,Region IX,Yes,Private,BS Agriculture,3,78.39,204292,3,Graduate,No,Yes,No,3,2,Yes,96.54,83,82,No
+STU00564,24,Male,Region X,Yes,Private,BS Accountancy,2,89.81,347087,0,Elementary,No,No,No,5,2,Yes,98.64,98,98,No
+STU00565,23,Female,Region I,Yes,Public,BS Engineering,4,88.91,629604,3,High School,No,No,No,6,2,No,93.85,86,100,No
+STU00566,17,Male,Region V,No,Public,BS Nursing,4,84.77,560562,0,College,No,No,No,3,1,No,89.31,99,96,No
+STU00567,18,Male,Region I,No,Public,BS Education,1,78.13,140458,4,Graduate,No,No,No,6,0,No,94.24,97,93,No
+STU00568,21,Female,Region XIII,Yes,Private,BS Information Technology,4,94.45,216729,4,College,No,No,No,8,3,Yes,98.36,96,92,Yes
+STU00569,20,Male,Region X,Yes,Public,BS Nursing,1,81.45,169762,1,College,No,No,No,5,1,No,95.03,96,84,No
+STU00570,20,Female,Region XI,Yes,Public,BS Architecture,4,97.08,75755,0,Elementary,No,No,No,4,2,No,94.53,94,94,Yes
+STU00571,18,Male,NCR,Yes,Private,BS Biology,3,91.73,399696,4,College,No,No,Yes,7,0,No,87.43,86,95,No
+STU00572,19,Male,Region IV-A,No,Public,BS Mathematics,2,85.71,448426,0,High School,No,No,Yes,7,1,No,85.84,97,83,Yes
+STU00573,23,Male,BARMM,Yes,Public,BS Biology,4,97.06,502700,5,Graduate,No,No,No,7,0,No,93.69,83,96,No
+STU00574,21,Female,Region VII,Yes,Public,BS Education,2,84.55,618127,0,Graduate,No,No,No,4,1,Yes,91.7,84,87,No
+STU00575,24,Female,Region XII,Yes,Private,BS Accountancy,2,80.04,273822,0,College,No,No,No,1,3,No,88.66,86,100,No
+STU00576,21,Male,Region IV-A,No,Private,BS Architecture,4,91.91,274306,5,Graduate,No,No,No,8,1,No,95.87,86,92,No
+STU00577,22,Male,Region XIII,No,Private,BS Agriculture,2,92.27,307162,2,College,No,No,No,4,0,Yes,86.57,82,81,No
+STU00578,19,Male,Region XI,No,Private,BS Biology,1,94.09,415941,2,Graduate,No,No,Yes,3,0,Yes,96.04,88,81,No
+STU00579,23,Female,Region IX,Yes,Public,BS Information Technology,2,81.35,175605,0,College,No,No,No,5,0,No,93.18,81,93,No
+STU00580,22,Male,Region X,No,Private,BS Agriculture,3,93.74,98942,0,College,No,No,No,5,3,No,95.1,83,85,Yes
+STU00581,19,Female,Region IV-A,No,Public,BS Architecture,3,96.49,265553,0,College,No,No,No,5,0,No,96.23,89,100,No
+STU00582,22,Male,Region IV-B,No,Public,BS Nursing,3,75.59,402981,0,High School,No,No,No,6,3,No,97.81,100,82,No
+STU00583,24,Male,Region VIII,No,Private,BS Information Technology,1,77.54,130034,0,Elementary,No,No,No,2,2,Yes,88.81,99,80,No
+STU00584,19,Female,Region XIII,No,Public,BS Psychology,1,97.66,129756,1,College,No,No,No,2,1,Yes,96.15,82,87,Yes
+STU00585,22,Male,Region IV-A,No,Public,BS Information Technology,2,86.38,636435,2,College,No,No,No,6,2,No,91.59,95,100,No
+STU00586,22,Male,Region VIII,Yes,Public,BS Accountancy,4,92.35,549413,5,Elementary,No,No,Yes,8,1,Yes,86.94,95,100,No
+STU00587,23,Female,Region V,Yes,Public,BS Psychology,1,87.73,324116,5,Elementary,No,No,No,5,2,No,90.75,100,83,No
+STU00588,17,Male,Region VI,No,Private,BS Biology,2,86.05,359887,3,Elementary,No,No,No,8,0,Yes,99.5,85,95,No
+STU00589,24,Female,Region VII,Yes,Public,BS Accountancy,1,77.46,130328,2,Graduate,No,No,Yes,3,0,No,94.21,83,81,No
+STU00590,19,Male,Region VI,No,Private,BS Information Technology,2,80.39,307761,5,College,No,No,Yes,3,2,Yes,88.71,98,87,No
+STU00591,23,Female,Region VI,Yes,Private,BS Computer Science,2,83.15,143586,0,Elementary,No,No,Yes,7,1,No,90.68,96,81,Yes
+STU00592,24,Female,Region II,Yes,Public,BS Business Administration,4,97.91,314150,1,College,No,No,No,8,1,No,90.83,97,95,Yes
+STU00593,17,Female,Region V,Yes,Private,BS Mathematics,3,84.71,541404,3,High School,No,No,No,2,3,No,98.36,98,99,No
+STU00594,24,Male,BARMM,Yes,Private,BS Psychology,2,88.95,569233,4,College,No,No,No,6,1,Yes,88.07,100,80,No
+STU00595,18,Male,Region XII,No,Private,BS Computer Science,3,78.63,428440,3,High School,No,No,No,2,2,Yes,87.43,100,90,No
+STU00596,20,Male,Region V,No,Public,BS Biology,2,94.34,480877,0,College,No,No,No,7,1,Yes,90.26,83,90,No
+STU00597,21,Male,Region VIII,Yes,Public,BS Biology,2,89,434009,4,Elementary,No,No,No,1,0,No,85.87,92,97,No
+STU00598,23,Male,Region VIII,Yes,Public,BS Biology,3,94.54,263450,0,High School,No,No,No,5,3,No,89.21,91,93,No
+STU00599,19,Male,Region XIII,Yes,Public,BS Nursing,1,75.6,208569,5,Graduate,Yes,No,No,3,1,Yes,88,94,87,No
+STU00600,18,Male,Region IV-A,Yes,Public,BS Education,1,96.9,558853,0,College,No,No,Yes,8,2,Yes,94.33,85,94,Yes
+STU00601,24,Female,Region VII,Yes,Public,BS Mathematics,4,78.98,50628,0,College,No,No,No,1,0,Yes,95.41,97,82,No
+STU00602,22,Female,Region VII,No,Public,BS Computer Science,2,91.6,372518,3,Graduate,No,No,No,6,1,No,86.85,84,96,No
+STU00603,22,Male,Region VII,Yes,Public,BS Psychology,2,86.99,625149,3,High School,No,No,No,1,0,No,86.22,85,81,No
+STU00604,24,Female,Region VIII,No,Public,BS Agriculture,2,87.96,234553,3,High School,No,No,No,5,3,Yes,90.35,93,92,Yes
+STU00605,17,Female,NCR,Yes,Public,BS Biology,4,79.29,310011,5,High School,No,Yes,No,5,1,No,93.67,94,81,No
+STU00606,22,Male,Region XII,No,Public,BS Biology,3,79.29,393122,1,College,No,No,No,5,1,Yes,99.64,84,98,No
+STU00607,24,Female,Region VI,Yes,Private,BS Education,2,97.16,421270,4,High School,No,No,Yes,4,3,Yes,88.92,96,89,Yes
+STU00608,19,Female,Region I,No,Private,BS Accountancy,4,94.77,559013,0,Graduate,No,No,No,8,1,No,87.41,88,100,No
+STU00609,23,Male,NCR,No,Private,BS Engineering,2,77.6,474547,5,High School,No,No,No,1,3,Yes,88.61,97,91,No
+STU00610,17,Male,Region IV-B,Yes,Private,BS Information Technology,1,75.74,613470,3,Elementary,No,No,No,7,3,Yes,87.46,100,91,No
+STU00611,22,Female,Region XII,Yes,Private,BS Biology,4,75.91,492093,0,Elementary,No,No,No,7,0,No,97.86,96,84,No
+STU00612,23,Male,CAR,Yes,Private,BS Biology,4,95.83,152692,4,Graduate,No,No,No,5,3,Yes,91.61,82,85,No
+STU00613,22,Female,Region III,No,Private,BS Engineering,1,77.82,623077,0,Graduate,No,No,No,3,3,No,87.48,96,91,No
+STU00614,21,Female,Region IV-B,Yes,Private,BS Biology,1,82.44,388967,5,High School,No,No,No,4,3,No,87.9,86,91,No
+STU00615,18,Male,BARMM,No,Public,BS Nursing,1,84.16,591577,1,Elementary,No,No,No,3,1,No,89.8,97,97,No
+STU00616,20,Female,Region I,Yes,Public,BS Agriculture,4,92.86,560387,0,Elementary,No,No,Yes,8,3,No,97.86,100,83,Yes
+STU00617,20,Male,Region VI,Yes,Private,BS Agriculture,4,84.17,553842,3,High School,No,No,Yes,8,0,No,90.23,93,94,No
+STU00618,17,Female,NCR,No,Public,BS Computer Science,2,95.87,206244,3,College,No,Yes,No,7,0,Yes,93.02,80,100,Yes
+STU00619,21,Female,Region VI,No,Private,BS Psychology,1,79.04,211913,2,College,No,No,No,4,2,No,87.14,93,92,No
+STU00620,17,Female,Region II,Yes,Public,BS Social Work,1,81.31,375057,3,College,No,No,No,8,2,Yes,90.63,87,91,No
+STU00621,23,Female,Region VII,Yes,Private,BS Nursing,3,82.41,537530,2,College,No,No,No,5,2,No,95.79,88,97,No
+STU00622,18,Female,Region XIII,Yes,Private,BS Social Work,4,95.06,104488,4,High School,No,No,No,6,1,Yes,90.49,81,96,Yes
+STU00623,20,Female,Region IV-A,No,Public,BS Education,2,81.99,469367,2,College,No,No,No,6,3,Yes,97.34,92,98,No
+STU00624,24,Female,Region IV-B,No,Public,BS Engineering,3,78.62,57142,5,College,No,No,No,8,3,No,96.56,84,98,No
+STU00625,23,Male,Region IV-A,No,Public,BS Engineering,2,75.53,62605,4,Graduate,No,No,No,7,0,No,92.43,91,80,No
+STU00626,21,Male,Region V,Yes,Private,BS Nursing,3,83.58,154484,3,High School,No,No,No,1,3,No,98.33,95,90,No
+STU00627,20,Female,BARMM,Yes,Private,BS Mathematics,4,75.06,642956,0,High School,No,No,No,6,1,No,86.65,81,91,No
+STU00628,18,Male,Region II,No,Private,BS Agriculture,2,81.29,206637,5,College,No,No,Yes,1,0,No,93.95,89,91,No
+STU00629,17,Male,CAR,No,Public,BS Business Administration,3,89.4,347136,3,Graduate,No,No,No,7,0,No,89.56,88,83,No
+STU00630,19,Female,Region VII,No,Public,BS Business Administration,2,80.63,342365,5,College,No,Yes,Yes,4,2,Yes,89.85,82,89,No
+STU00631,20,Male,Region VIII,Yes,Public,BS Agriculture,1,97.7,375839,2,College,No,No,No,1,3,Yes,87.95,83,84,Yes
+STU00632,20,Male,NCR,Yes,Public,BS Mathematics,2,80.46,557854,0,College,No,Yes,Yes,4,1,No,96.21,84,89,No
+STU00633,24,Male,Region XI,Yes,Private,BS Psychology,4,79.76,79570,5,College,No,No,No,1,2,No,86.19,98,100,No
+STU00634,24,Male,Region II,No,Private,BS Information Technology,3,77.11,188143,2,Graduate,No,No,No,5,0,No,97.25,95,86,No
+STU00635,20,Female,Region III,No,Public,BS Computer Science,2,86.47,143161,5,Graduate,No,No,No,6,0,No,90.14,86,86,Yes
+STU00636,23,Female,Region VII,Yes,Private,BS Nursing,2,96.23,517583,2,Graduate,No,No,No,3,3,Yes,87.88,81,88,No
+STU00637,18,Male,Region XII,Yes,Public,BS Psychology,1,85.26,52145,3,Elementary,No,No,No,8,0,No,99.87,97,96,No
+STU00638,18,Male,Region X,No,Public,BS Mathematics,4,76.66,304747,3,Graduate,No,No,No,8,1,Yes,88.95,93,91,No
+STU00639,23,Female,Region I,Yes,Private,BS Information Technology,3,96.41,219923,0,Elementary,No,No,No,5,0,No,97.32,89,81,Yes
+STU00640,17,Male,Region XIII,Yes,Private,BS Social Work,1,97.27,399491,1,Graduate,No,No,No,4,0,No,87.58,82,84,No
+STU00641,19,Male,CAR,No,Private,BS Social Work,4,88,527418,4,High School,No,No,No,8,1,Yes,87.08,91,89,No
+STU00642,23,Male,Region XII,Yes,Public,BS Engineering,2,94.94,226041,0,High School,No,No,No,1,1,Yes,96.06,88,97,Yes
+STU00643,23,Male,Region X,Yes,Private,BS Psychology,2,77.35,483128,4,Graduate,No,No,Yes,1,2,No,97.2,82,80,No
+STU00644,19,Male,Region V,No,Public,BS Engineering,1,91.86,561400,4,Elementary,Yes,No,No,6,3,No,85.08,90,91,Yes
+STU00645,23,Female,Region IV-A,Yes,Public,BS Business Administration,1,82.39,258296,4,College,No,No,No,6,0,Yes,97.3,87,89,No
+STU00646,17,Male,Region XII,No,Private,BS Accountancy,4,83.91,253786,0,College,No,No,No,4,0,No,88.19,89,81,No
+STU00647,21,Male,Region X,Yes,Public,BS Psychology,4,96.98,571944,5,Graduate,No,No,No,1,3,No,94.97,91,82,No
+STU00648,23,Female,Region VI,Yes,Private,BS Business Administration,4,97.91,482770,0,Graduate,No,No,No,6,0,No,99.23,99,91,No
+STU00649,19,Male,Region II,Yes,Private,BS Computer Science,1,83.76,363069,4,Graduate,No,No,No,5,1,No,97.19,86,94,No
+STU00650,17,Male,Region XII,Yes,Private,BS Biology,4,94.42,300669,4,Elementary,No,No,No,4,3,Yes,87.95,96,84,No
+STU00651,22,Female,Region V,Yes,Private,BS Social Work,3,86.79,360327,0,Elementary,No,No,No,5,0,No,94,98,97,No
+STU00652,18,Female,Region IV-A,No,Private,BS Psychology,4,86.59,151871,5,Elementary,No,No,No,1,2,Yes,97.55,96,84,No
+STU00653,17,Female,Region I,No,Private,BS Business Administration,3,83.83,481657,4,Elementary,No,No,No,3,2,Yes,92.85,97,80,No
+STU00654,24,Female,Region VI,No,Public,BS Education,1,94.42,407119,1,College,No,Yes,No,2,1,No,86.54,85,85,Yes
+STU00655,23,Male,Region IV-A,No,Private,BS Education,1,86.07,272419,1,Graduate,No,No,No,6,2,No,89.76,94,100,No
+STU00656,20,Female,NCR,Yes,Public,BS Accountancy,2,90.85,540713,0,Graduate,No,No,No,3,0,No,86.14,98,96,No
+STU00657,21,Male,Region XII,Yes,Public,BS Agriculture,4,77.83,204340,3,High School,No,No,Yes,1,2,Yes,91.07,94,87,No
+STU00658,19,Female,CAR,No,Private,BS Engineering,4,96.51,465277,1,College,No,No,No,6,3,Yes,87.13,99,95,No
+STU00659,19,Female,Region XIII,No,Private,BS Architecture,4,83.18,306914,4,Graduate,Yes,No,No,6,3,No,95.29,91,91,No
+STU00660,22,Female,Region III,Yes,Public,BS Computer Science,4,82.13,325539,0,Graduate,No,No,No,7,2,No,89.54,98,98,No
+STU00661,24,Male,Region VII,Yes,Private,BS Biology,3,81.38,540144,0,Graduate,No,No,No,3,2,No,88.05,100,94,No
+STU00662,23,Male,Region X,Yes,Private,BS Nursing,1,77.86,152106,5,Elementary,No,Yes,Yes,8,1,No,92.06,96,98,No
+STU00663,23,Male,Region VII,Yes,Public,BS Biology,4,80.68,227928,0,Graduate,No,No,No,7,2,No,87.16,99,99,No
+STU00664,22,Male,Region III,Yes,Private,BS Agriculture,2,84.52,345289,4,Elementary,No,No,No,1,2,No,91.02,83,96,No
+STU00665,17,Female,NCR,Yes,Private,BS Accountancy,2,88.1,408494,3,High School,No,No,No,5,2,Yes,98.13,100,100,No
+STU00666,21,Female,Region IV-B,Yes,Private,BS Mathematics,3,76.51,519986,4,Graduate,No,No,No,8,0,No,86.72,80,97,No
+STU00667,22,Male,Region IV-B,Yes,Private,BS Information Technology,2,97.35,129891,5,High School,No,No,No,4,1,No,86.6,100,98,Yes
+STU00668,19,Male,Region VIII,Yes,Public,BS Biology,3,85.33,437118,2,Elementary,No,No,No,5,3,No,92.01,88,81,No
+STU00669,22,Female,Region IV-A,No,Public,BS Mathematics,1,93.89,350020,1,College,No,No,No,8,2,No,86.91,97,93,Yes
+STU00670,23,Female,Region VII,No,Private,BS Business Administration,1,88.36,623216,1,Graduate,No,No,No,6,1,No,89.49,88,96,No
+STU00671,20,Female,Region XI,No,Private,BS Psychology,2,95.32,601745,0,Elementary,No,No,No,2,3,No,94.37,88,84,No
+STU00672,18,Male,CAR,No,Private,BS Education,3,87.48,436249,0,Graduate,No,No,Yes,7,1,No,87.37,84,91,No
+STU00673,23,Female,Region VII,Yes,Private,BS Business Administration,4,75.77,447309,0,Elementary,No,No,No,2,2,No,98.82,86,90,No
+STU00674,23,Female,Region VII,Yes,Public,BS Agriculture,3,76.75,482129,0,College,No,No,No,7,1,No,89.43,93,82,No
+STU00675,17,Female,Region I,Yes,Public,BS Business Administration,4,81.46,494229,5,College,No,No,No,6,2,Yes,88.6,84,95,No
+STU00676,19,Male,BARMM,Yes,Public,BS Architecture,4,80.54,542085,0,Graduate,No,No,No,8,2,No,87.08,94,93,No
+STU00677,17,Male,CAR,No,Private,BS Psychology,2,75.99,362841,0,High School,No,No,No,6,1,No,99.42,88,83,No
+STU00678,17,Female,Region X,Yes,Public,BS Mathematics,4,83.05,329900,1,College,No,No,No,3,3,No,95.12,88,91,No
+STU00679,24,Male,Region III,Yes,Private,BS Biology,4,75.79,403143,0,Graduate,No,No,No,6,3,No,98.6,95,90,No
+STU00680,19,Female,Region VI,Yes,Private,BS Information Technology,4,96.29,516636,5,Elementary,No,No,Yes,8,3,No,86.23,80,80,No
+STU00681,21,Male,Region V,Yes,Public,BS Business Administration,2,82.58,455109,1,Graduate,No,Yes,No,3,0,Yes,97.54,98,82,No
+STU00682,24,Male,Region III,Yes,Private,BS Engineering,3,82.14,534567,5,Graduate,Yes,No,No,3,0,No,86.4,95,94,No
+STU00683,22,Female,Region IV-A,No,Public,BS Nursing,3,91.5,594734,2,Elementary,No,No,No,3,2,No,88.04,84,90,No
+STU00684,24,Female,Region I,Yes,Private,BS Engineering,3,79.13,82707,1,College,No,No,No,8,2,No,90.6,100,96,No
+STU00685,19,Female,Region IV-B,No,Private,BS Agriculture,4,83.99,61219,2,Graduate,No,No,No,2,2,No,96.41,86,84,No
+STU00686,17,Male,Region II,Yes,Private,BS Business Administration,4,79.49,339032,1,Elementary,No,No,No,2,1,Yes,99.19,96,89,No
+STU00687,20,Male,Region VII,No,Private,BS Architecture,4,91.71,403925,0,College,No,No,No,1,2,No,98.28,91,85,No
+STU00688,23,Male,Region III,No,Public,BS Mathematics,2,83.04,292754,3,High School,No,No,No,1,0,Yes,89.42,98,81,No
+STU00689,18,Male,Region III,No,Private,BS Business Administration,4,95.12,418421,3,High School,No,No,No,1,3,Yes,85.39,81,80,No
+STU00690,24,Male,Region XIII,Yes,Private,BS Engineering,4,78.3,486326,0,Elementary,No,No,No,6,0,No,94.81,80,84,No
+STU00691,18,Female,Region I,No,Public,BS Computer Science,1,89.71,554353,0,Graduate,No,No,No,6,1,Yes,93.65,95,94,No
+STU00692,23,Male,Region XIII,No,Private,BS Engineering,4,80.6,161657,4,Graduate,No,No,No,5,3,No,95.22,100,99,No
+STU00693,17,Female,Region X,No,Public,BS Social Work,3,75,465247,5,Graduate,Yes,No,Yes,1,1,No,91.77,100,92,No
+STU00694,21,Male,NCR,No,Private,BS Computer Science,3,89.49,417929,3,Graduate,No,No,No,4,3,Yes,94.44,88,100,No
+STU00695,21,Male,Region XII,No,Public,BS Computer Science,3,80.54,177105,0,Elementary,No,No,No,7,1,No,94.83,83,95,No
+STU00696,19,Female,Region XI,No,Public,BS Psychology,1,94.63,300009,2,Graduate,No,No,No,8,1,No,87.43,89,93,No
+STU00697,23,Male,Region XI,No,Public,BS Education,4,89.03,182432,0,High School,No,No,No,6,0,Yes,89.82,89,92,Yes
+STU00698,21,Female,Region IV-A,Yes,Public,BS Business Administration,2,85.29,550576,5,Elementary,No,No,No,7,3,No,90.91,91,95,No
+STU00699,21,Male,Region VI,No,Public,BS Social Work,1,84.8,121010,0,College,No,No,No,2,0,Yes,97.32,87,87,No
+STU00700,22,Female,Region IV-B,Yes,Private,BS Biology,3,93.52,106251,2,College,No,No,No,3,2,No,91.33,83,94,No
+STU00701,19,Male,Region IV-B,Yes,Public,BS Accountancy,2,93.75,537018,3,High School,No,No,Yes,2,0,No,96.03,90,91,No
+STU00702,20,Female,Region XI,No,Private,BS Architecture,1,95.88,237248,1,College,No,No,No,3,0,No,98.29,89,91,No
+STU00703,21,Female,Region XI,No,Private,BS Information Technology,1,94.79,143878,1,College,No,No,Yes,3,1,No,85.7,86,88,Yes
+STU00704,20,Female,Region VIII,No,Private,BS Engineering,1,94.47,455302,1,High School,No,No,Yes,3,1,Yes,97.12,90,90,No
+STU00705,18,Female,Region III,Yes,Public,BS Business Administration,4,92.65,297713,2,Elementary,No,No,No,8,3,No,97.46,95,91,No
+STU00706,20,Female,Region I,Yes,Public,BS Business Administration,1,90.02,122624,2,Elementary,No,No,Yes,2,2,Yes,96.42,82,90,Yes
+STU00707,20,Male,Region I,Yes,Private,BS Information Technology,2,76.36,549623,1,Elementary,No,No,No,2,2,No,97.67,95,95,No
+STU00708,17,Female,CAR,No,Public,BS Engineering,4,86.02,81045,2,Elementary,No,No,No,5,3,Yes,88.72,96,100,Yes
+STU00709,24,Male,Region I,Yes,Private,BS Nursing,3,76.62,612738,3,Graduate,No,No,No,7,0,No,85.42,90,85,No
+STU00710,19,Male,Region I,No,Public,BS Biology,1,88.19,209384,0,Graduate,No,No,No,2,3,No,95.83,90,97,No
+STU00711,17,Male,Region IV-A,Yes,Private,BS Business Administration,1,88.75,121035,3,Elementary,No,No,No,1,0,Yes,90.79,85,93,No
+STU00712,24,Male,CAR,Yes,Public,BS Nursing,4,87.58,565279,5,College,No,No,No,8,0,No,85.8,91,100,No
+STU00713,20,Female,BARMM,No,Public,BS Agriculture,2,79.3,157676,2,Elementary,No,Yes,Yes,3,3,No,95.15,91,94,Yes
+STU00714,20,Female,CAR,Yes,Private,BS Nursing,3,90.48,51416,0,College,Yes,No,No,7,2,No,92.51,90,93,Yes
+STU00715,17,Male,Region V,No,Private,BS Mathematics,3,91.59,77337,5,High School,No,Yes,No,6,1,No,97.95,87,94,Yes
+STU00716,19,Female,Region I,Yes,Public,BS Architecture,1,90.17,520361,2,Elementary,No,No,No,1,1,No,91.08,84,89,No
+STU00717,24,Female,Region I,No,Private,BS Psychology,1,78.34,535582,1,Graduate,No,No,No,5,3,Yes,93.91,85,89,No
+STU00718,19,Male,Region XI,Yes,Public,BS Biology,3,79.26,356062,5,High School,No,No,No,5,1,No,90.07,80,81,No
+STU00719,21,Male,Region XI,No,Private,BS Business Administration,3,90.01,300538,0,High School,No,No,No,1,2,No,89.39,96,93,No
+STU00720,21,Male,Region I,Yes,Private,BS Mathematics,3,80.54,341816,0,College,No,No,No,2,0,No,85.01,97,92,No
+STU00721,23,Male,Region VII,Yes,Private,BS Social Work,3,87.85,257950,2,College,No,No,No,6,1,Yes,94.87,87,85,No
+STU00722,18,Female,Region XII,Yes,Private,BS Nursing,2,80.09,604275,3,College,Yes,No,No,8,1,Yes,96.57,82,82,No
+STU00723,17,Female,Region IX,No,Public,BS Social Work,2,87.96,607833,0,Elementary,No,Yes,Yes,5,2,No,93.35,84,82,No
+STU00724,19,Male,Region IV-B,No,Private,BS Computer Science,1,95.53,439914,3,Graduate,No,No,No,3,2,No,89.34,91,91,No
+STU00725,19,Male,Region XIII,No,Private,BS Biology,3,87.98,344908,2,Graduate,No,No,No,4,0,No,90.01,84,90,No
+STU00726,19,Male,Region II,Yes,Private,BS Mathematics,4,91.09,574592,3,High School,No,No,No,4,0,No,94.01,97,98,No
+STU00727,21,Female,Region XII,Yes,Private,BS Mathematics,2,97.38,412730,4,High School,No,No,No,1,2,No,89.25,91,87,No
+STU00728,24,Male,BARMM,Yes,Private,BS Accountancy,1,93.07,590591,1,Elementary,No,No,No,4,2,No,98.07,94,100,No
+STU00729,22,Female,Region XI,Yes,Private,BS Social Work,2,92.84,139039,5,College,No,No,Yes,6,2,No,92.87,94,97,Yes
+STU00730,18,Male,BARMM,No,Private,BS Computer Science,3,83.1,114352,3,Graduate,No,No,No,2,2,No,94.64,92,98,No
+STU00731,24,Male,Region IX,Yes,Public,BS Education,2,84.38,166858,1,Graduate,No,No,No,4,1,Yes,97.9,100,89,No
+STU00732,22,Male,Region IX,No,Public,BS Engineering,2,94.6,166019,1,Elementary,No,No,No,6,0,No,85.2,98,91,Yes
+STU00733,22,Male,Region XIII,Yes,Private,BS Information Technology,3,92.26,124288,1,College,No,No,No,7,2,Yes,92.37,84,95,Yes
+STU00734,20,Female,Region V,Yes,Public,BS Accountancy,3,81.18,332896,4,College,No,No,No,2,1,Yes,97.88,97,96,No
+STU00735,24,Male,Region IV-B,Yes,Public,BS Agriculture,3,90.13,339662,4,Elementary,No,No,Yes,8,0,No,89.37,80,92,Yes
+STU00736,22,Female,Region IX,Yes,Private,BS Social Work,1,83.18,83048,0,College,No,Yes,No,1,2,No,90.85,84,98,No
+STU00737,22,Female,Region VII,Yes,Public,BS Nursing,3,93.3,227171,1,Graduate,No,No,Yes,5,3,No,93.33,87,99,Yes
+STU00738,23,Male,Region II,Yes,Public,BS Computer Science,2,83.67,79542,5,College,No,No,No,2,1,No,93.35,100,94,Yes
+STU00739,18,Female,CAR,No,Public,BS Social Work,4,80.01,156917,4,Elementary,Yes,No,No,1,3,No,92.7,84,91,No
+STU00740,23,Female,BARMM,Yes,Private,BS Architecture,3,90.49,225758,4,Elementary,No,No,No,2,2,Yes,91.4,83,84,No
+STU00741,17,Female,Region V,Yes,Public,BS Engineering,4,87.32,172919,0,High School,No,No,No,2,0,Yes,98.81,91,85,No
+STU00742,21,Male,NCR,Yes,Private,BS Psychology,2,87.97,387420,5,Elementary,No,No,No,1,2,No,85.71,93,85,No
+STU00743,18,Male,Region IV-A,Yes,Public,BS Computer Science,3,76.68,539204,5,Graduate,No,No,No,7,0,Yes,87.35,90,99,No
+STU00744,18,Female,Region VI,Yes,Private,BS Business Administration,2,76.56,279444,4,Elementary,No,No,Yes,7,1,No,86.35,90,93,No
+STU00745,18,Male,NCR,Yes,Private,BS Business Administration,2,83.14,458154,3,College,No,No,No,5,1,No,88.4,99,80,No
+STU00746,24,Female,Region XII,Yes,Private,BS Architecture,1,82.22,273480,5,Graduate,No,No,Yes,4,1,No,85.33,96,97,No
+STU00747,20,Male,Region XII,Yes,Private,BS Computer Science,2,91.98,566209,1,Elementary,No,No,No,3,2,No,87.13,92,90,No
+STU00748,21,Male,Region XIII,Yes,Private,BS Architecture,3,80.8,619736,0,Elementary,No,No,No,8,2,No,93.9,93,88,No
+STU00749,17,Male,Region I,Yes,Public,BS Agriculture,2,82.54,172792,4,Graduate,No,No,Yes,5,2,Yes,91.37,91,84,Yes
+STU00750,23,Female,Region I,Yes,Private,BS Psychology,1,80.47,152996,0,Elementary,No,No,No,4,1,No,99.33,80,82,No
+STU00751,19,Male,BARMM,Yes,Private,BS Education,3,94.58,59938,0,High School,No,No,No,2,2,No,98.51,82,95,Yes
+STU00752,20,Male,Region II,Yes,Private,BS Social Work,4,96.18,315609,5,Elementary,No,No,Yes,2,3,No,92.19,100,88,Yes
+STU00753,21,Male,Region IV-A,No,Private,BS Information Technology,3,79.6,51544,2,College,No,No,No,5,0,Yes,97.47,87,100,No
+STU00754,19,Female,Region X,No,Private,BS Engineering,4,88.44,493249,4,Graduate,No,No,No,3,2,Yes,94.12,89,86,No
+STU00755,24,Male,Region XI,Yes,Private,BS Mathematics,1,91.41,179688,0,Graduate,No,No,No,7,1,Yes,90.68,81,90,No
+STU00756,21,Female,Region IX,No,Private,BS Agriculture,3,97.75,452585,4,Graduate,No,Yes,No,3,3,No,88.93,87,90,Yes
+STU00757,21,Female,Region VI,Yes,Private,BS Information Technology,3,85.4,180878,4,College,No,No,No,1,1,No,98.43,96,81,No
+STU00758,23,Male,Region V,Yes,Private,BS Engineering,2,88.77,326468,0,High School,No,No,No,2,2,Yes,97.89,88,86,No
+STU00759,24,Female,Region V,No,Private,BS Biology,2,95.23,147961,0,Elementary,No,No,No,1,1,No,90.17,83,85,No
+STU00760,24,Male,Region XII,Yes,Private,BS Nursing,3,88.75,51275,3,High School,No,No,No,7,3,Yes,98.68,85,95,No
+STU00761,24,Female,BARMM,No,Public,BS Architecture,4,92.64,466961,4,High School,No,Yes,No,2,1,No,96.31,85,88,No
+STU00762,23,Male,Region I,Yes,Private,BS Information Technology,4,75.26,453467,0,Elementary,No,No,No,3,0,Yes,92.87,84,80,No
+STU00763,21,Female,Region IX,No,Public,BS Mathematics,4,90.48,495663,2,Graduate,No,No,No,5,0,No,93.57,91,87,No
+STU00764,17,Female,Region IX,Yes,Private,BS Accountancy,2,80.58,305173,2,High School,No,No,No,2,3,Yes,86.67,80,82,No
+STU00765,23,Female,Region IV-A,Yes,Public,BS Accountancy,4,78.65,229293,4,Elementary,No,Yes,No,4,2,No,93.69,98,93,No
+STU00766,24,Female,Region XII,Yes,Public,BS Nursing,2,86.47,378634,5,Graduate,No,No,No,4,2,Yes,97.1,96,90,No
+STU00767,24,Male,BARMM,Yes,Public,BS Information Technology,3,82.73,96504,0,High School,No,No,No,8,3,No,87.24,88,93,Yes
+STU00768,19,Female,Region V,Yes,Private,BS Nursing,2,75.98,450706,3,High School,No,No,No,2,1,No,87.34,90,90,No
+STU00769,18,Female,Region XII,Yes,Public,BS Mathematics,3,77.81,353004,3,Elementary,No,No,No,2,3,No,98.21,96,80,No
+STU00770,18,Male,Region IV-B,Yes,Public,BS Agriculture,4,93.26,428405,2,High School,No,No,Yes,5,2,Yes,87.49,97,95,Yes
+STU00771,24,Male,Region II,Yes,Public,BS Psychology,1,92.84,405222,0,Elementary,No,No,No,4,0,No,95.88,85,88,No
+STU00772,23,Male,Region XIII,Yes,Public,BS Architecture,3,90.9,488759,0,High School,No,No,No,2,0,Yes,85.3,80,93,No
+STU00773,20,Female,Region II,Yes,Private,BS Information Technology,3,80.24,637957,0,High School,No,No,No,6,0,No,92.03,85,82,No
+STU00774,22,Female,Region VI,No,Private,BS Mathematics,4,77.45,93309,2,Graduate,No,No,No,4,3,No,87.73,93,87,No
+STU00775,19,Male,Region IV-B,No,Public,BS Computer Science,2,94.51,201762,1,Elementary,No,No,No,3,3,No,88.59,99,81,Yes
+STU00776,20,Female,Region VI,No,Private,BS Computer Science,1,77.59,214225,4,High School,No,No,Yes,1,2,No,99.61,89,91,No
+STU00777,18,Female,Region XII,No,Private,BS Psychology,4,97,590967,1,Graduate,No,No,No,4,1,No,89.55,98,84,No
+STU00778,19,Male,Region III,Yes,Private,BS Mathematics,3,90.44,338308,0,Graduate,Yes,No,No,1,3,No,89.83,95,95,Yes
+STU00779,23,Female,Region V,Yes,Public,BS Agriculture,1,86.84,600021,3,Graduate,No,No,Yes,7,1,No,98.3,94,88,No
+STU00780,20,Male,Region I,Yes,Private,BS Information Technology,4,85.82,269469,5,High School,No,Yes,No,6,3,No,90.34,86,95,Yes
+STU00781,21,Male,NCR,No,Private,BS Biology,2,83.43,463520,2,High School,No,No,No,3,0,No,92.83,87,95,No
+STU00782,19,Male,Region V,Yes,Public,BS Social Work,2,87.29,333164,3,High School,No,No,Yes,5,2,No,97.9,95,96,Yes
+STU00783,19,Female,Region VII,No,Private,BS Biology,3,92.23,140398,0,Elementary,No,No,Yes,5,1,No,89.36,92,98,Yes
+STU00784,20,Female,NCR,No,Public,BS Computer Science,4,94.49,458437,0,High School,Yes,No,No,7,0,Yes,97.96,91,92,Yes
+STU00785,24,Female,NCR,Yes,Private,BS Information Technology,1,87.76,444172,2,College,No,No,No,6,1,No,87.39,83,94,No
+STU00786,18,Female,Region VII,Yes,Public,BS Architecture,1,88.53,298904,3,Graduate,No,No,No,3,2,No,96.29,82,98,No
+STU00787,18,Male,Region XIII,Yes,Public,BS Social Work,2,93.32,642138,2,High School,No,No,No,6,3,Yes,92.89,98,91,No
+STU00788,17,Female,Region IV-A,Yes,Private,BS Education,2,78.83,473595,2,Graduate,No,No,No,1,0,No,92.04,88,95,No
+STU00789,20,Female,Region VIII,Yes,Public,BS Education,2,79.25,373647,2,High School,No,Yes,No,7,3,No,94.94,97,98,No
+STU00790,19,Female,Region II,Yes,Private,BS Engineering,1,93.2,513614,0,High School,No,No,No,5,0,No,93.84,94,98,No
+STU00791,24,Male,Region XII,Yes,Private,BS Computer Science,2,90.9,146037,4,Elementary,Yes,No,Yes,4,2,Yes,93.53,98,97,Yes
+STU00792,17,Male,Region VI,No,Public,BS Biology,3,78.08,350171,0,Graduate,No,No,No,3,3,No,89.49,92,100,No
+STU00793,19,Female,Region VII,Yes,Public,BS Accountancy,1,78.54,62133,3,High School,No,Yes,No,4,0,No,87.01,90,81,No
+STU00794,20,Male,Region XI,Yes,Private,BS Education,4,76.68,615239,5,High School,No,No,No,5,0,No,90.32,87,87,No
+STU00795,24,Female,Region IV-A,Yes,Private,BS Engineering,3,89.45,433616,4,Elementary,No,Yes,No,5,2,No,96.64,87,80,Yes
+STU00796,18,Male,Region IX,Yes,Public,BS Accountancy,2,76.7,358607,5,High School,No,No,Yes,8,0,No,85.91,86,81,No
+STU00797,23,Male,BARMM,Yes,Private,BS Computer Science,1,96.91,82486,0,Elementary,No,No,No,1,1,No,92.71,95,81,Yes
+STU00798,23,Male,Region VIII,Yes,Private,BS Business Administration,4,86.1,168928,0,College,No,No,No,5,1,No,89.32,91,83,No
+STU00799,23,Male,Region X,Yes,Public,BS Information Technology,1,90.51,182397,2,College,No,No,No,1,3,No,92.94,100,87,Yes
+STU00800,21,Male,Region VIII,Yes,Public,BS Social Work,3,77.39,394472,4,Elementary,No,No,No,8,0,Yes,95.28,89,98,No
+STU00801,20,Female,Region XIII,Yes,Public,BS Engineering,4,81.48,525655,0,College,No,No,No,2,3,No,97.43,91,93,No
+STU00802,22,Female,Region XII,No,Public,BS Information Technology,3,75.5,324956,0,Elementary,Yes,No,No,1,2,Yes,95.04,81,80,No
+STU00803,18,Male,Region IX,Yes,Private,BS Biology,2,87.99,61183,5,College,No,Yes,No,4,2,Yes,90.39,100,89,Yes
+STU00804,22,Male,Region XI,Yes,Private,BS Business Administration,3,93.97,374956,3,Graduate,No,No,No,8,2,Yes,92.03,86,84,No
+STU00805,19,Female,Region V,Yes,Private,BS Architecture,4,94.65,79482,3,College,No,No,No,7,1,No,96.66,82,80,No
+STU00806,23,Male,Region VIII,Yes,Public,BS Psychology,4,80.59,381114,2,College,No,No,No,1,1,No,97.32,88,97,No
+STU00807,24,Female,NCR,Yes,Public,BS Architecture,1,90.38,198517,4,High School,No,No,No,7,2,No,86.54,91,92,No
+STU00808,22,Male,Region XI,Yes,Public,BS Information Technology,2,87.49,246707,4,College,No,No,No,4,1,No,97.96,97,95,Yes
+STU00809,17,Female,Region VI,Yes,Public,BS Accountancy,1,79.04,105159,5,College,No,No,No,8,2,No,91.58,95,99,No
+STU00810,19,Male,Region I,Yes,Private,BS Education,1,82.42,152496,5,High School,No,No,Yes,6,1,Yes,85.01,93,88,No
+STU00811,20,Female,Region IV-A,Yes,Public,BS Mathematics,1,88.55,111264,5,Elementary,No,No,No,6,3,No,86.39,85,81,Yes
+STU00812,17,Male,Region IV-A,No,Private,BS Mathematics,4,86.15,448054,3,Graduate,No,No,No,4,1,No,91,82,80,No
+STU00813,23,Male,Region IV-A,Yes,Public,BS Information Technology,2,77.29,299334,5,College,No,No,No,8,3,No,96.84,87,96,No
+STU00814,19,Male,Region VIII,No,Public,BS Biology,4,88.4,64362,5,High School,No,No,No,8,2,Yes,98.81,84,92,No
+STU00815,17,Male,Region V,No,Private,BS Biology,1,80.5,211096,5,Graduate,No,No,No,6,3,Yes,94.66,100,93,No
+STU00816,24,Male,Region VI,No,Public,BS Mathematics,1,82.26,333206,4,Graduate,No,No,No,3,1,No,86.97,83,81,No
+STU00817,19,Male,Region II,No,Private,BS Business Administration,3,96.27,625951,5,Graduate,Yes,No,No,2,1,No,99.5,98,93,No
+STU00818,21,Male,Region V,Yes,Private,BS Nursing,3,82.03,533934,5,High School,No,No,No,5,1,No,86.67,83,98,No
+STU00819,21,Female,Region X,Yes,Public,BS Agriculture,4,81.22,141759,4,Graduate,No,No,Yes,6,3,No,97.3,100,81,Yes
+STU00820,23,Male,Region I,No,Private,BS Computer Science,3,95.86,52902,5,High School,No,No,Yes,7,0,Yes,100,96,85,Yes
+STU00821,18,Female,NCR,Yes,Private,BS Accountancy,1,93.86,319652,0,College,No,No,No,4,1,Yes,95.53,83,87,No
+STU00822,18,Female,Region IV-A,Yes,Private,BS Nursing,3,95.83,354665,4,Graduate,No,No,No,1,3,Yes,87.31,85,97,No
+STU00823,20,Male,Region VI,No,Private,BS Information Technology,2,86.4,285707,4,College,No,No,No,2,3,No,89.64,96,87,No
+STU00824,24,Female,NCR,Yes,Public,BS Computer Science,4,87.53,333142,2,Graduate,No,No,No,3,2,Yes,94.02,85,82,No
+STU00825,24,Male,Region IV-B,No,Public,BS Accountancy,1,77.82,228019,0,Elementary,No,Yes,No,5,3,No,93.74,97,88,No
+STU00826,17,Male,Region III,Yes,Private,BS Social Work,4,89.46,376222,2,Graduate,No,No,Yes,5,3,No,98.72,100,99,No
+STU00827,22,Male,Region III,No,Public,BS Nursing,1,93.54,487228,0,High School,No,No,No,2,1,Yes,99.77,82,87,No
+STU00828,22,Male,CAR,No,Private,BS Education,3,81.37,608563,5,High School,No,No,No,8,2,No,97.08,88,84,No
+STU00829,24,Female,CAR,Yes,Private,BS Architecture,2,93,444841,3,High School,No,Yes,No,8,0,No,90.29,97,80,No
+STU00830,18,Male,Region X,Yes,Private,BS Business Administration,4,85.12,614629,0,High School,No,No,No,1,2,Yes,90.66,94,83,No
+STU00831,17,Male,Region I,Yes,Public,BS Social Work,1,81.24,531363,2,High School,No,No,No,3,3,No,99.2,87,96,No
+STU00832,22,Female,Region VIII,Yes,Public,BS Agriculture,4,79.93,148438,3,High School,No,No,No,3,2,No,85.16,80,92,No
+STU00833,21,Male,BARMM,No,Private,BS Mathematics,2,84.92,642249,4,High School,No,No,No,1,0,No,85.29,97,88,No
+STU00834,24,Female,Region VII,No,Public,BS Information Technology,1,76.12,417660,0,Elementary,No,No,No,7,1,No,98.07,98,88,No
+STU00835,20,Male,Region II,No,Private,BS Engineering,1,83.32,577782,5,High School,No,No,No,4,2,No,94.55,80,99,No
+STU00836,19,Female,Region V,Yes,Private,BS Social Work,4,84.35,159525,4,Elementary,No,No,No,4,2,No,96.94,99,80,No
+STU00837,21,Male,Region I,Yes,Public,BS Computer Science,4,91.86,473608,0,High School,No,Yes,No,6,2,No,95.88,92,81,Yes
+STU00838,24,Male,CAR,No,Public,BS Information Technology,1,90.25,158119,3,High School,No,No,No,4,3,No,98.01,92,85,Yes
+STU00839,24,Female,Region XII,No,Public,BS Business Administration,2,75.29,447985,2,Graduate,No,No,No,7,2,No,87.39,90,96,No
+STU00840,21,Female,Region VI,No,Private,BS Agriculture,1,85.08,206668,2,High School,No,No,No,5,1,No,91.3,83,97,No
+STU00841,20,Male,Region IV-A,No,Public,BS Accountancy,2,92.74,236332,4,Graduate,No,No,Yes,8,1,Yes,96.23,83,98,Yes
+STU00842,22,Male,Region V,No,Private,BS Mathematics,3,83.83,548401,1,High School,No,Yes,Yes,7,1,No,93.62,87,100,No
+STU00843,23,Female,Region III,Yes,Private,BS Education,1,86.76,289328,3,Graduate,Yes,No,No,1,0,No,91.97,99,82,Yes
+STU00844,21,Male,Region VIII,Yes,Public,BS Accountancy,4,96.66,146323,5,Elementary,No,No,No,6,2,No,97.55,87,85,Yes
+STU00845,19,Male,Region III,Yes,Private,BS Engineering,3,81.84,96665,5,High School,Yes,Yes,No,2,1,Yes,91.84,89,97,Yes
+STU00846,19,Male,Region X,Yes,Public,BS Agriculture,4,86.96,602417,1,College,No,No,No,5,2,Yes,87.35,91,87,No
+STU00847,21,Male,CAR,No,Public,BS Education,4,94.47,99562,1,College,No,No,No,2,2,No,89.54,91,98,Yes
+STU00848,20,Female,Region III,No,Private,BS Business Administration,2,85.85,259838,3,Elementary,No,No,No,8,3,Yes,97.61,89,98,No
+STU00849,20,Male,Region X,Yes,Private,BS Nursing,1,80.57,512307,5,College,No,No,No,7,0,No,86.24,96,84,No
+STU00850,18,Female,Region XII,Yes,Private,BS Business Administration,4,88.42,225774,0,Elementary,No,No,No,5,2,No,89.91,85,84,No
+STU00851,20,Female,Region IV-A,No,Private,BS Business Administration,3,78.69,208787,3,High School,No,No,Yes,2,2,No,94.02,82,80,No
+STU00852,19,Female,BARMM,No,Private,BS Education,2,83.29,544082,2,College,No,No,No,8,3,No,95.04,96,93,No
+STU00853,22,Male,Region XIII,No,Private,BS Psychology,4,80.03,311250,5,Graduate,No,No,No,7,2,No,89.38,90,80,No
+STU00854,23,Male,CAR,No,Private,BS Accountancy,4,85.86,166284,5,Elementary,No,No,Yes,1,3,No,93.12,84,86,No
+STU00855,17,Female,Region IX,Yes,Private,BS Agriculture,3,85.31,56881,1,College,No,No,No,1,0,No,89.74,82,96,No
+STU00856,20,Female,NCR,Yes,Private,BS Nursing,3,96.62,108475,5,High School,No,No,Yes,7,3,No,91.33,80,92,Yes
+STU00857,24,Male,Region VIII,No,Public,BS Education,1,83.46,232713,0,Elementary,No,No,No,6,3,No,87.28,94,91,No
+STU00858,17,Male,Region IV-B,No,Private,BS Biology,2,83.6,459624,0,Elementary,No,Yes,Yes,4,1,Yes,97.82,99,81,No
+STU00859,24,Female,Region X,No,Private,BS Social Work,4,80.6,429006,0,College,No,No,No,4,3,No,89.63,90,83,No
+STU00860,24,Male,Region I,Yes,Public,BS Engineering,4,96.99,522002,3,Elementary,No,No,No,3,1,Yes,97.86,89,89,No
+STU00861,17,Female,Region II,Yes,Private,BS Engineering,2,97.75,294879,3,Elementary,No,No,No,2,2,No,88.82,95,94,Yes
+STU00862,17,Female,Region VI,Yes,Private,BS Biology,1,81.46,546008,4,Graduate,No,No,No,4,2,Yes,87.96,100,88,No
+STU00863,23,Female,Region X,No,Private,BS Psychology,2,75.19,380326,5,Elementary,No,No,No,1,3,No,88.81,97,87,No
+STU00864,20,Female,CAR,Yes,Public,BS Biology,1,89.96,587129,0,High School,No,No,No,3,1,No,99.09,90,81,No
+STU00865,23,Male,NCR,No,Private,BS Business Administration,1,75.61,631438,3,Elementary,No,No,Yes,2,3,No,97.06,91,89,No
+STU00866,24,Male,CAR,Yes,Private,BS Nursing,1,90.93,638942,3,Elementary,No,No,No,4,3,No,86.96,87,91,No
+STU00867,24,Male,Region XI,Yes,Public,BS Engineering,1,94.69,572933,0,College,No,No,No,5,1,Yes,95.75,87,83,No
+STU00868,17,Female,NCR,Yes,Public,BS Architecture,2,82.74,567736,5,Graduate,No,No,No,6,2,No,91.11,91,95,No
+STU00869,24,Male,Region IV-A,Yes,Private,BS Social Work,2,78.05,383354,5,High School,Yes,No,Yes,2,2,Yes,92.61,89,94,No
+STU00870,18,Female,Region VI,Yes,Private,BS Mathematics,2,86.14,151686,3,Elementary,No,No,No,3,2,No,96.8,97,83,No
+STU00871,17,Male,Region VII,No,Private,BS Social Work,3,78.19,484250,0,Graduate,No,No,No,5,3,Yes,87.77,87,94,No
+STU00872,20,Male,Region X,Yes,Public,BS Biology,2,91.74,289108,4,Elementary,No,No,No,2,3,No,93.48,95,94,No
+STU00873,18,Female,Region VII,No,Private,BS Agriculture,3,86.82,71971,2,Elementary,No,No,No,2,1,No,85.66,92,88,Yes
+STU00874,20,Female,BARMM,No,Public,BS Mathematics,3,81.22,548258,3,College,No,Yes,No,6,1,No,86.59,98,99,No
+STU00875,21,Male,Region VIII,No,Private,BS Computer Science,1,96.59,284840,0,Graduate,No,No,No,1,1,Yes,97.84,98,84,Yes
+STU00876,20,Male,Region XI,Yes,Private,BS Architecture,3,90.85,93379,1,High School,No,No,No,2,1,No,91.01,82,91,No
+STU00877,22,Male,Region III,Yes,Public,BS Accountancy,3,96.62,517864,3,High School,No,No,No,4,1,Yes,90.81,81,94,No
+STU00878,17,Female,Region V,Yes,Public,BS Information Technology,1,91.06,573588,1,High School,No,No,No,4,2,No,92.69,90,81,No
+STU00879,19,Female,Region VII,Yes,Public,BS Engineering,2,85.52,318783,1,College,No,No,No,4,3,No,96.12,87,99,Yes
+STU00880,22,Female,Region I,No,Public,BS Social Work,1,96.65,179734,1,Elementary,No,No,No,1,2,No,89.21,95,89,Yes
+STU00881,24,Female,Region XIII,Yes,Private,BS Psychology,1,89.89,198064,1,High School,No,No,Yes,4,1,No,94.46,90,92,No
+STU00882,23,Male,Region VI,Yes,Private,BS Business Administration,2,93.17,530772,2,Graduate,No,No,No,8,3,Yes,96.76,98,90,No
+STU00883,22,Male,Region XII,Yes,Private,BS Engineering,2,96.96,541314,3,High School,No,Yes,No,8,2,Yes,92.74,87,95,Yes
+STU00884,23,Male,Region VII,Yes,Private,BS Psychology,3,94.5,388156,1,College,No,No,No,3,1,No,94.33,88,89,No
+STU00885,17,Female,CAR,Yes,Public,BS Architecture,2,76.68,88333,4,Graduate,No,No,No,8,2,No,95.64,97,87,No
+STU00886,17,Female,NCR,Yes,Private,BS Agriculture,1,91.38,474244,0,Elementary,No,No,No,1,0,No,97,93,83,No
+STU00887,22,Female,Region V,No,Private,BS Biology,4,96.46,240108,4,Elementary,Yes,No,No,7,1,No,91.99,81,85,Yes
+STU00888,18,Female,Region X,No,Private,BS Information Technology,3,85.15,162657,5,High School,No,No,No,1,3,No,96.32,100,82,Yes
+STU00889,22,Female,Region IV-A,No,Public,BS Architecture,2,93.13,401697,1,Elementary,No,Yes,No,4,3,No,93.65,82,88,Yes
+STU00890,20,Female,Region V,Yes,Public,BS Business Administration,4,94.13,111199,2,Elementary,No,No,No,3,2,No,88.76,80,97,Yes
+STU00891,23,Female,Region X,No,Public,BS Engineering,1,88.82,192363,3,High School,No,No,Yes,3,3,Yes,86.85,96,88,Yes
+STU00892,22,Female,Region VI,Yes,Public,BS Computer Science,1,77.9,411349,4,College,No,Yes,No,7,1,No,87.19,82,98,No
+STU00893,17,Female,Region XIII,Yes,Public,BS Education,1,90.59,429982,0,Graduate,No,No,Yes,1,2,No,87.24,84,94,Yes
+STU00894,21,Male,Region IV-A,Yes,Public,BS Business Administration,3,83.87,555014,0,Elementary,No,No,No,6,3,No,97,94,85,No
+STU00895,21,Male,Region IV-A,No,Private,BS Computer Science,2,76.55,102738,2,High School,No,No,No,5,2,Yes,99.03,90,92,No
+STU00896,17,Male,Region II,No,Private,BS Information Technology,2,90.38,366133,1,Elementary,No,No,No,5,1,Yes,90.19,89,81,No
+STU00897,21,Female,Region XIII,Yes,Public,BS Accountancy,2,90.06,329287,0,Elementary,Yes,No,No,3,1,Yes,87.92,92,80,Yes
+STU00898,22,Male,Region IV-A,No,Private,BS Information Technology,1,79.16,273137,3,Elementary,No,No,No,3,3,No,98.4,95,80,No
+STU00899,21,Female,Region X,No,Public,BS Architecture,3,92.28,617361,3,High School,No,No,No,7,0,Yes,93.83,95,94,No
+STU00900,18,Female,Region V,Yes,Public,BS Psychology,4,82.04,68607,1,Graduate,No,No,No,3,1,Yes,99.13,92,93,No
+STU00901,17,Female,Region V,Yes,Public,BS Agriculture,2,96.77,131238,5,Elementary,No,No,No,7,0,Yes,90.6,88,83,Yes
+STU00902,19,Male,NCR,No,Private,BS Computer Science,4,83.14,393199,4,College,No,No,No,3,0,No,87.73,86,89,No
+STU00903,21,Male,Region II,No,Private,BS Computer Science,4,84.01,82690,4,Graduate,No,No,No,5,0,No,98.95,83,99,No
+STU00904,18,Female,Region I,No,Private,BS Mathematics,2,95.74,578092,5,College,No,No,No,2,3,Yes,93.06,89,96,No
+STU00905,19,Female,Region VIII,Yes,Private,BS Agriculture,3,76.73,613290,0,High School,No,No,No,5,1,Yes,94.61,85,84,No
+STU00906,19,Female,Region V,Yes,Public,BS Social Work,2,88.88,145040,0,Graduate,No,No,No,2,3,No,97.73,84,87,No
+STU00907,18,Female,Region VIII,Yes,Public,BS Business Administration,2,80.48,330613,0,Graduate,No,No,No,1,2,No,95.52,84,87,No
+STU00908,19,Female,Region II,No,Private,BS Accountancy,1,92.21,415020,2,Graduate,No,Yes,No,8,0,Yes,99.79,91,87,No
+STU00909,20,Male,Region VI,Yes,Public,BS Information Technology,1,80.42,389904,0,Elementary,No,No,No,4,3,No,91.02,85,87,No
+STU00910,23,Male,Region VI,No,Public,BS Agriculture,4,89.63,626879,4,College,No,No,Yes,5,3,No,97.16,91,95,No
+STU00911,18,Female,CAR,No,Private,BS Computer Science,2,83.82,242572,0,Elementary,No,No,No,3,0,No,96.88,91,88,No
+STU00912,19,Female,CAR,No,Public,BS Engineering,4,90.97,287139,4,Graduate,No,No,No,7,3,Yes,88.77,87,92,Yes
+STU00913,17,Male,Region XII,Yes,Public,BS Social Work,4,91.61,295708,0,College,No,No,No,3,1,No,95.02,82,84,No
+STU00914,21,Female,NCR,Yes,Private,BS Biology,2,83.85,562075,4,Graduate,No,No,No,8,3,No,96.77,96,96,No
+STU00915,20,Female,Region XIII,No,Private,BS Biology,2,92.89,331910,4,High School,No,No,No,8,1,Yes,87.09,90,83,No
+STU00916,19,Male,Region V,Yes,Private,BS Accountancy,2,87.36,606654,3,College,No,No,No,7,3,No,96.15,97,92,No
+STU00917,24,Male,Region XIII,No,Public,BS Information Technology,4,87.94,208525,1,High School,No,No,Yes,5,2,Yes,97.59,93,84,Yes
+STU00918,23,Male,Region III,Yes,Private,BS Education,1,80.17,114983,0,College,No,No,No,1,1,No,87.02,96,85,No
+STU00919,18,Male,Region XIII,Yes,Private,BS Psychology,2,78.45,114046,3,College,No,No,Yes,8,3,No,90.22,93,98,No
+STU00920,21,Male,NCR,No,Private,BS Information Technology,3,88.89,247742,1,College,No,No,No,6,1,No,92.03,92,90,No
+STU00921,22,Male,Region VI,No,Private,BS Engineering,2,92.7,465036,0,High School,No,No,No,2,3,No,97.42,99,91,No
+STU00922,17,Female,BARMM,No,Public,BS Psychology,4,77.81,86496,0,Graduate,No,No,No,3,2,Yes,89.65,100,92,No
+STU00923,22,Female,Region IV-B,Yes,Public,BS Agriculture,2,90.42,244312,3,High School,No,No,No,4,1,Yes,92.73,80,80,Yes
+STU00924,23,Male,Region III,Yes,Private,BS Nursing,2,91.74,515031,0,Elementary,No,No,No,8,0,No,98.44,97,97,No
+STU00925,20,Female,Region XII,No,Public,BS Education,4,93.7,329214,0,Elementary,No,No,No,4,3,No,96.99,98,85,Yes
+STU00926,17,Female,NCR,Yes,Private,BS Business Administration,3,92.78,387773,0,High School,No,No,No,3,2,Yes,95.53,99,95,No
+STU00927,22,Female,Region V,Yes,Private,BS Architecture,4,97.36,614430,2,High School,No,Yes,No,1,2,No,87.73,94,95,No
+STU00928,22,Male,Region X,Yes,Public,BS Psychology,1,80.59,154047,5,College,No,No,No,7,1,No,97.53,84,93,No
+STU00929,19,Male,Region VIII,Yes,Private,BS Mathematics,2,82.34,316046,2,College,Yes,Yes,No,1,0,No,90.83,91,84,No
+STU00930,24,Female,Region I,Yes,Private,BS Architecture,3,91.78,500834,5,College,No,No,No,1,0,No,88.9,98,90,No
+STU00931,20,Male,Region IX,Yes,Private,BS Education,2,82.54,457153,2,College,No,No,No,5,0,No,93.12,86,100,No
+STU00932,20,Male,Region IV-A,Yes,Public,BS Computer Science,1,83.75,294352,5,Elementary,No,No,No,4,3,No,93.81,92,97,No
+STU00933,18,Female,Region VII,No,Private,BS Computer Science,2,94.17,235004,1,College,No,No,No,3,1,No,97.89,90,85,Yes
+STU00934,18,Female,Region XI,Yes,Private,BS Computer Science,2,90.3,85609,1,Elementary,No,No,No,3,1,No,96.77,93,98,Yes
+STU00935,22,Male,Region IX,No,Private,BS Engineering,2,86.24,71857,0,College,No,No,No,2,2,Yes,92.94,88,88,Yes
+STU00936,20,Female,NCR,Yes,Public,BS Agriculture,4,88.33,350037,1,Elementary,No,No,Yes,2,2,No,92.5,87,94,Yes
+STU00937,20,Female,BARMM,No,Private,BS Social Work,4,78.03,205793,1,College,No,No,No,3,0,Yes,86.71,97,91,No
+STU00938,23,Female,Region XIII,No,Private,BS Engineering,4,76.26,643201,0,High School,No,No,No,5,0,Yes,92.46,97,95,No
+STU00939,21,Female,Region XIII,Yes,Public,BS Nursing,3,90.48,250638,0,Graduate,No,No,Yes,3,3,Yes,93.75,87,91,Yes
+STU00940,21,Female,Region III,Yes,Public,BS Accountancy,1,81.03,527500,3,High School,No,No,No,7,0,No,99.85,94,87,No
+STU00941,20,Male,Region X,Yes,Private,BS Accountancy,2,75.93,360038,5,High School,No,No,No,6,1,Yes,95.36,96,100,No
+STU00942,20,Male,Region IV-A,No,Private,BS Architecture,3,77.62,120118,5,College,No,Yes,Yes,2,2,No,86.08,80,81,No
+STU00943,19,Male,Region XIII,Yes,Public,BS Social Work,3,84.96,179863,0,Elementary,No,No,Yes,8,3,No,92.15,91,80,No
+STU00944,21,Female,BARMM,No,Public,BS Nursing,1,86.71,392828,5,Elementary,No,No,No,4,1,Yes,89.66,91,98,No
+STU00945,23,Female,BARMM,No,Public,BS Architecture,2,97.95,161636,0,Graduate,No,No,No,5,2,Yes,90.32,95,97,Yes
+STU00946,22,Female,Region IV-B,No,Public,BS Agriculture,3,80.5,335486,0,High School,No,No,Yes,8,3,Yes,96.96,99,86,Yes
+STU00947,24,Male,Region IX,No,Private,BS Business Administration,2,82.16,270958,0,Graduate,No,No,Yes,7,1,Yes,88.76,80,83,No
+STU00948,19,Male,Region VII,Yes,Public,BS Nursing,1,93.73,342725,0,College,No,No,No,3,1,No,93.36,90,89,No
+STU00949,18,Female,Region II,Yes,Private,BS Computer Science,1,94.55,227803,3,College,No,No,No,8,2,No,95.5,91,95,Yes
+STU00950,21,Male,CAR,Yes,Public,BS Computer Science,4,94.23,277960,4,College,No,No,No,5,1,Yes,88.89,97,91,Yes
+STU00951,22,Male,Region IV-B,Yes,Private,BS Information Technology,4,87.03,126477,2,College,No,No,No,4,0,No,93.03,87,83,No
+STU00952,18,Female,CAR,No,Private,BS Mathematics,2,81.19,263279,0,High School,No,No,No,8,0,No,85.9,92,89,No
+STU00953,24,Female,Region IV-A,Yes,Public,BS Psychology,1,85.08,119215,3,High School,No,No,No,6,1,No,89.72,96,87,No
+STU00954,21,Male,CAR,No,Public,BS Architecture,1,78.27,430970,5,College,No,Yes,No,2,0,Yes,86.08,88,87,No
+STU00955,17,Female,Region I,Yes,Public,BS Computer Science,1,83.33,608355,5,College,No,No,No,1,1,Yes,86.12,93,80,No
+STU00956,18,Male,Region II,Yes,Public,BS Biology,1,85.01,366934,0,Graduate,No,No,No,8,1,No,98.14,81,99,No
+STU00957,22,Female,Region IV-A,Yes,Private,BS Social Work,2,97.03,158741,4,Elementary,No,No,No,6,2,No,94.74,89,96,Yes
+STU00958,18,Female,Region VII,Yes,Private,BS Engineering,2,79.13,526324,2,College,No,No,No,7,3,Yes,98.51,84,82,No
+STU00959,20,Male,Region XI,Yes,Public,BS Agriculture,1,93.61,170059,1,College,No,No,No,6,1,No,87.25,92,85,Yes
+STU00960,18,Male,Region IX,Yes,Public,BS Mathematics,2,77.39,557988,0,College,No,Yes,No,2,2,No,99.73,91,94,No
+STU00961,18,Male,Region XI,No,Private,BS Mathematics,2,81.13,266701,1,High School,No,No,Yes,6,0,No,85.87,89,97,No
+STU00962,19,Male,Region XI,No,Public,BS Psychology,4,91.97,634391,0,High School,No,No,No,6,3,Yes,86.48,87,90,No
+STU00963,22,Female,CAR,Yes,Private,BS Information Technology,2,86.9,203710,5,College,No,Yes,No,1,1,No,92.17,98,95,Yes
+STU00964,23,Female,Region V,Yes,Private,BS Social Work,3,88.01,477119,1,College,No,No,Yes,4,3,Yes,95.41,88,86,No
+STU00965,23,Male,Region IV-B,Yes,Private,BS Nursing,3,87.37,173222,0,High School,No,No,No,3,1,Yes,99.62,82,86,No
+STU00966,21,Male,Region XIII,No,Public,BS Education,3,93.9,120718,2,College,No,No,No,2,3,No,98.28,90,82,Yes
+STU00967,19,Female,Region VI,No,Private,BS Education,4,84.01,637655,1,Graduate,No,No,No,4,1,No,95.87,83,100,No
+STU00968,24,Male,Region IX,No,Private,BS Agriculture,1,87.56,498201,3,Graduate,No,No,No,7,0,No,95.85,90,88,No
+STU00969,22,Male,Region V,Yes,Public,BS Information Technology,4,80.22,400326,3,High School,No,No,Yes,7,0,No,91.44,99,85,No
+STU00970,24,Female,Region II,Yes,Public,BS Business Administration,1,81,196640,3,High School,No,No,No,6,0,No,91.35,100,84,No
+STU00971,22,Male,Region XI,No,Public,BS Business Administration,4,76.03,457111,5,College,No,No,No,1,0,No,98.51,91,89,No
+STU00972,18,Male,Region III,Yes,Private,BS Architecture,3,90.54,231377,5,College,No,No,No,7,1,No,95.65,97,88,No
+STU00973,21,Male,Region X,No,Private,BS Computer Science,2,87.5,499970,0,Graduate,No,No,No,5,0,Yes,91.69,81,83,No
+STU00974,22,Male,Region VIII,No,Public,BS Social Work,1,82.15,293067,0,Elementary,No,No,No,5,2,No,96.01,87,94,No
+STU00975,17,Male,CAR,Yes,Public,BS Architecture,4,91.48,223485,0,Graduate,No,Yes,Yes,5,2,Yes,93.36,91,88,Yes
+STU00976,24,Male,Region XII,No,Private,BS Biology,3,92.91,378417,3,College,No,No,Yes,5,1,No,99.09,95,86,No
+STU00977,20,Female,Region XI,Yes,Private,BS Mathematics,2,80.55,637877,0,Elementary,No,No,No,7,3,No,98.06,80,85,No
+STU00978,19,Male,Region IV-A,Yes,Private,BS Engineering,3,77.26,489683,5,College,No,No,Yes,8,1,No,87.7,83,100,No
+STU00979,24,Female,Region XII,No,Public,BS Psychology,4,78.76,79016,2,Graduate,Yes,No,Yes,7,1,Yes,97.33,94,87,No
+STU00980,24,Male,Region I,Yes,Public,BS Biology,3,83.03,613216,1,High School,No,No,No,2,1,No,97.37,87,97,No
+STU00981,21,Male,Region IV-A,No,Private,BS Accountancy,4,93.81,610102,1,College,No,No,No,1,2,No,95.91,84,87,No
+STU00982,21,Male,Region XIII,Yes,Private,BS Information Technology,2,78.88,598635,5,College,No,No,No,1,2,No,96.54,97,98,No
+STU00983,19,Male,Region XIII,No,Private,BS Nursing,3,96.02,131481,3,Elementary,No,No,No,4,0,No,87.94,97,98,Yes
+STU00984,23,Female,Region IV-B,Yes,Public,BS Education,4,88.08,85186,0,High School,No,No,No,3,1,No,95.69,90,96,Yes
+STU00985,24,Male,Region IV-A,No,Private,BS Psychology,1,88.36,272589,1,Graduate,No,No,No,2,0,No,91.13,90,100,No
+STU00986,23,Female,Region I,Yes,Private,BS Biology,3,92.8,128823,1,Elementary,No,No,No,6,3,No,98.81,87,83,No
+STU00987,17,Female,Region IV-B,Yes,Private,BS Engineering,3,86.98,117511,2,High School,No,Yes,Yes,8,2,No,98.01,97,83,Yes
+STU00988,20,Female,Region XIII,No,Private,BS Computer Science,1,76.35,441413,5,College,No,No,No,8,3,No,97.91,83,90,No
+STU00989,18,Female,CAR,Yes,Public,BS Social Work,4,81.36,295911,4,Elementary,No,No,No,7,0,No,92.15,96,86,No
+STU00990,21,Male,Region I,No,Public,BS Computer Science,2,91.37,392349,1,High School,No,No,No,2,3,No,90.19,91,85,No
+STU00991,19,Male,Region IX,Yes,Public,BS Mathematics,2,92.5,565180,5,Graduate,No,Yes,Yes,5,1,Yes,98.42,96,96,Yes
+STU00992,20,Female,Region VII,No,Public,BS Computer Science,2,92.32,453216,4,College,No,No,No,2,1,No,90.74,97,85,No
+STU00993,20,Male,Region IV-A,No,Private,BS Business Administration,3,93.77,336715,3,Graduate,No,No,No,6,0,No,90.96,83,83,No
+STU00994,22,Male,BARMM,Yes,Public,BS Nursing,1,85.3,572021,4,Elementary,No,No,No,5,2,No,99.99,93,88,No
+STU00995,22,Female,Region III,Yes,Public,BS Accountancy,2,84.19,362289,1,College,No,No,No,3,0,Yes,93.28,94,81,No
+STU00996,20,Female,Region VII,Yes,Private,BS Mathematics,1,79.7,149531,2,College,No,Yes,No,2,0,No,88.23,95,88,No
+STU00997,21,Female,Region II,Yes,Private,BS Architecture,1,85.91,587824,2,High School,No,Yes,No,7,2,No,97.44,83,97,No
+STU00998,21,Female,Region V,Yes,Public,BS Education,3,88.18,122388,2,High School,No,No,No,7,2,Yes,95.28,86,94,Yes
+STU00999,20,Female,Region XI,Yes,Private,BS Nursing,4,84.17,461340,5,Graduate,No,No,Yes,3,2,No,96.68,81,82,No
+STU01000,20,Male,Region VII,No,Public,BS Mathematics,1,94.64,176277,0,Graduate,No,No,No,7,1,No,89.08,91,96,Yes
